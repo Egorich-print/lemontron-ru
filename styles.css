@@ -386,10 +386,24 @@ a.tag-image:hover {text-decoration:none;}
 .small {width:1px;}
 
 /* CONFIGURATOR */
-#configurator {padding:10px; background:#101; display:flex; flex-direction:column; gap:10px; margin-bottom:20px;}
+.configurator-react-root {width:100%;}
+.configurator-app {display:flex; gap:var(--gap); width:100%; margin-bottom:20px;}
+#configurator {display:flex; flex-direction:column; gap:10px; max-width:300px;}
 #configurator fieldset {display:flex; flex-direction:column; border-radius:8px; border:1px solid rgba(255,255,255,.1); gap:5px;}
 #configurator legend {padding:0 5px; font-family:Righteous, sans-serif;}
-#configurator label {display:flex; justify-content:space-between; font-size:12px; align-items:center;}
-#configurator select {color:#fff; background:#000; border:none; border-radius:5px; font-family:"JetBrains Mono", monospace; padding:3px 5px; width:160px; font-size:12px;}
+#configurator label {display:flex; justify-content:space-between; font-size:12px; align-items:center; gap:5px;}
+#configurator select {color:#fff; background:#222; border:none; border-radius:5px; font-family:"JetBrains Mono", monospace; padding:3px 5px; font-size:12px;}
 #configurator button {border-radius:100px; background:#ff0; border:none; color:#000; padding:8px; cursor:pointer; font-family:Righteous, sans-serif;}
-.configurator-title {text-align:center; font-weight:bold; padding-bottom:10px; font-family:Righteous, sans-serif;}
+.config-diff {margin-top:10px; border:1px solid #30363d; border-radius:6px; overflow:hidden; background:#0d1117; flex:1;}
+.config-diff-title {padding:8px 12px; border-bottom:1px solid #30363d; color:#c9d1d9; font-size:12px; font-family:"JetBrains Mono", monospace; background:#161b22;}
+.config-diff-empty {padding:10px 12px; color:#8b949e; font-size:12px;}
+.config-diff-pre {margin:0; padding:8px 0; overflow:auto; font-size:11px; line-height:1.45; font-family:"JetBrains Mono", monospace;}
+.config-diff-line {display:block; padding:0 12px; white-space:pre;}
+.config-diff-line.meta {color:#8b949e;}
+.config-diff-line.context {color:#c9d1d9;}
+.config-diff-line.collapsed {color:#8b949e; font-style:italic; background:rgba(110,118,129,.12);}
+.config-diff-line.added {color:#aff5b4; background:rgba(46,160,67,.20);}
+.config-diff-line.removed {color:#ffdcd7; background:rgba(248,81,73,.20);}
+.config-diff-title {display:flex; align-items:center; justify-content:space-between; gap:10px;}
+.config-diff-toggle {display:flex; align-items:center; gap:6px; color:#c9d1d9; font-size:11px; font-family:"JetBrains Mono", monospace; cursor:pointer; user-select:none;}
+.config-diff-toggle input {margin:0;}
