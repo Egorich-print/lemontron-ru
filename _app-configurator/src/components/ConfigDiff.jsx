@@ -33,7 +33,7 @@ export function ConfigDiff({baselineText, contentText}) {
 	return (
 		<div className="config-diff">
 			<div className="config-diff-title">
-				<span>printer.cfg diff (Default -&gt; Current)</span>
+				<span>printer.cfg</span>
 				<label className="config-diff-toggle">
 					<input
 						type="checkbox"

@@ -5,13 +5,11 @@ export function useOptions(options) {
 		return options.find(option => option.isDefault) || options[0];
 	}, [options]);
 
-	const [selectedValue, setValue] = useState(defaultOption.label);
+	const [id, setId] = useState(defaultOption._id);
 
-	const selectedOption = useMemo(() => {
-		return options.find((option) => option.label === selectedValue) || options[0] || null;
-	}, [options, selectedValue]);
+	const selected = useMemo(() => {
+		return options.find(r => r._id === id);
+	}, [options, id]);
 
-	return {
-		selected: selectedOption, setValue, options,
-	};
+	return {selected, setId, options};
 }
