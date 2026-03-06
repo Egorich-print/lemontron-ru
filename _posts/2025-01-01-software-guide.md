@@ -2,7 +2,7 @@
 layout: post
 title: Software guide
 thumbnail: /lemontron-rev-a/build-guide/intro---sd-card.jpg
-categories: [guide]
+categories: [ guide ]
 ---
 
 Lemontron's official config: Mainsail OS on a Raspberry Pi.
@@ -56,7 +56,7 @@ In the menu interface that appears...
 3. Click on the "Machine" tab (the last one) and
    upload the config files.
 
-## Install AutoHotspot
+## Install AccessPopup
 
-[AutoHotspot](https://github.com/RaspberryConnect/AutoHotspot-Installer) can automatically put your Pi
-in hotspot mode if your WiFi network is not around
+[AccessPopup](https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/203-automated-switching-accesspoint-wifi-network)
+can automatically put your Pi in hotspot mode if your WiFi network is not around
