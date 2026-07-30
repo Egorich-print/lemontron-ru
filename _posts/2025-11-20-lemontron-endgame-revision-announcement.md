@@ -1,116 +1,115 @@
 ---
 layout: post
-title: Lemontron "Endgame Revision" Annoucement
+title: Анонс Lemontron «Endgame Revision»
 categories: [ news ]
 thumbnail: /assets/content/endgame-announcement-video.jpg
 excerpt: |-
-  After a full year of design, testing, and refinement, the Lemontron has reached the Endgame milestone.
+  После года проектирования, тестирования и доработок Lemontron достиг вехи Endgame.
 ---
 
-After a full year of design, testing, and refinement, the Lemontron has reached what I'm calling the "Endgame"
-milestone. The Lemontron has upgraded into a far more capable machine: Stronger, cooler, easier to build, and
-dramatically more rigid & repeatable.
+После года проектирования, тестирования и доработок Lemontron достиг того, что я называю вехой «Endgame».
+Lemontron превратился в гораздо более способную машину: более прочную, более холодную, более простую в сборке и
+значительно более жёсткую и повторяемую.
 
 {% include youtube-video.html id="FU5CCRJrfcg" %}
 
-This update is the cumulative one-year overview of changes across Revisions B through E, driven by community feedback,
-discoveries, and a relentless attempt to squeeze more performance out of the space-constrained form factor.
+Это обновление — совокупный годовой обзор изменений ревизий B–E, основанный на отзывах сообщества,
+открытиях и неустанных попытках выжать больше производительности из ограниченного форм-фактора.
 
-Below is an overview of what's changed:
+Ниже представлен обзор того, что изменилось:
 
-## A New Extruder: The Endgame Lemonstruder
+## Новый экструдер: Endgame Lemonstruder
 
-The biggest leap forward is the new 4.5:1 geared extruder. Earlier versions relied on a hob mounted directly to the
-motor shaft. That approach worked-sometimes-but it also ran hot, offered very little mechanical margin, and behaved
-inconsistently depending on the motor.
+Самый большой шаг вперёд — это новый редукторный экструдер 4.5:1. Ранние версии использовали хоб, установленный
+непосредственно на вал мотора. Этот подход работал — иногда — но он сильно грелся, давал мало механического запаса
+и вёл себя нестабильно в зависимости от мотора.
 
-The new design uses a 16-tooth drive gear, a 72-tooth reduction gear, and a larger intermediate gear riding on a
-post. The result is:
+Новая конструкция использует ведущую шестерню на 16 зубьев, редукционную шестерню на 72 зуба и большую
+промежуточную шестерню на оси. Результат:
 
-- High torque with stable grip
-- Minimal heat transfer to filament
-- Faster flow rate, exceeding 43mm³/s
-- Good thermals even after long heat soaks
+- Высокий крутящий момент с надёжным захватом
+- Минимальная передача тепла филаменту
+- Скорость подачи более 43 мм³/с
+- Хорошая термостабильность даже после долгого прогрева
 
-It's compact, powerful, and finally feels like the extruder this printer deserved from the beginning.
+Компактный, мощный — наконец-то экструдер, которого этот принтер заслуживал с самого начала.
 
-## The 225-Degree Wraparound Cooling Duct
+## 225-градусный охватывающий обдув
 
-Strong part cooling airflow has always been a challenge in such a cramped tool head. After multiple failed
-designs—including dual ducts, a 180-degree curved outlet, and even a full 360-degree "ring" duct, I
-landed on a 225-degree wraparound that unlocks the fan's full cooling abilities.
+Сильный обдув детали всегда был проблемой в такой тесной головке инструмента. После множества неудачных
+конструкций — включая двойные воздуховоды, 180-градусный изогнутый выход и даже полное 360-градусное «кольцо» — я
+остановился на 225-градусном охватывающем воздуховоде, раскрывающем полный потенциал вентилятора.
 
-This design:
+Эта конструкция:
 
-- Delivers most airflow to the front where it matters
-- Routes a controlled amount to the sides and rear
-- Avoids internal restrictions that choke the fan
-- Has large directed outlets
+- Направляет большую часть потока воздуха вперёд, где это важнее всего
+- Направляет контролируемое количество в стороны и назад
+- Избегает внутренних ограничений, которые душат вентилятор
+- Имеет большие направленные отверстия
 
-## Full Chassis Cooling Overhaul
+## Полное обновление обдува шасси
 
-Paired with larger fans, this system outputs 8× the airflow of earlier prototypes.
+В паре с более крупными вентиляторами эта система выдаёт в 8 раз больше воздушного потока, чем ранние прототипы.
 
-- Fans directly cool the motors, design inspired by art_nattanon- a fan is touching each motor
-- Quad nearly-chassis-height fans
-- Optional copper VRAM-style heatsinks for additional surface area
+- Вентиляторы напрямую охлаждают моторы — дизайн вдохновлён art_nattanon — вентилятор касается каждого мотора
+- Четыре вентилятора почти на всю высоту шасси
+- Опциональные медные радиаторы в стиле VRAM для дополнительной площади
 
-This helps the motors, especially the extruder, stay cool and stable during long prints, which directly fixes most print
-issues.
+Это помогает моторам, особенно экструдеру, оставаться холодными и стабильными во время долгой печати, что напрямую
+устраняет большинство проблем печати.
 
-## Structural Improvements Everywhere
+## Структурные улучшения повсюду
 
-Many of the most impactful changes are subtle: geometry tweaks, reinforced features, and progressively more thoughtful
-design-for-manufacturing decisions. A few highlights:
+Многие из самых эффективных изменений незаметны: доработка геометрии, усиление элементов и всё более продуманные
+решения по подготовке производства. Несколько основных моментов:
 
-- Stronger Z-Block: Shifting the motors outward allows more material where it matters most, reduces flex, and enables
-  the use of preferred
-  bearing sizes.
-- New Lead Nut Seat: A taller, reinforced seat prevents Z-offset drift—even when printed in PETG.
-- Probe Mount: Revised walls prevent cracking of the probe's mounting tabs and improves durability.
-- Relocated Tensioner: Instead of hollowing out the critical Z-block, the tensioner now sits at the front and pivots
-  around the motor screw. Cleaner,
-  stronger, and simpler.
-- Updated Bracket + Edge Connector Fix: A new receiving channel fully restrains the PCB tab in the edge connector,
-  eliminating the up/down play that caused
-  Z-offset shifts.
-- One-Handed Bed Assembly: Added guide rails allow you to drop the bed holder into place with a single hand.
+- **Усиленный Z-блок**: Смещение моторов наружу позволяет добавить материал в самых важных местах, уменьшает прогиб
+  и позволяет использовать оптимальные размеры подшипников.
+- **Новое гнездо гайки Z**: Усиленное гнездо предотвращает дрейф Z-offset — даже при печати PETG.
+- **Крепление датчика**: Переработанные стенки предотвращают растрескивание крепёжных ушек датчика и повышают
+  долговечность.
+- **Перенесённый тензионер**: Вместо выборки критического Z-блока тензионер теперь расположен спереди и
+  поворачивается вокруг винта мотора. Чище, прочнее и проще.
+- **Обновлённый кронштейн + фикс edge-коннектора**: Новый принимающий канал полностью фиксирует контактную площадку
+  PCB в edge-коннекторе, устраняя люфт вверх/вниз, вызывавший дрейф Z-offset.
+- **Сборка стола одной рукой**: Добавлены направляющие, позволяющие установить держатель стола одной рукой.
 
-## The Screw Elimination Saga
+## Сага об устранении винтов
 
-From Rev A through E, I've been slimming down the BOM. Every unnecessary fastener is one more part to track, buy, and
-install. Over time:
+С Rev A по Rev E я постепенно сокращал BOM. Каждый лишний крепёж — это ещё одна деталь, которую нужно отслеживать,
+покупать и устанавливать. Со временем:
 
-- Screw types dropped from 13 to 7
-- Various countersinks were swapped for stronger alternatives
-- Short screws were replaced with longer ones + printed spacers
-- Raspberry Pi mounting switched from M3 to M2.5
-- Heat-set insert geometry was optimized while reducing screws as a side-effect
+- Количество типов винтов сократилось с 13 до 7
+- Различные цековки заменены на более прочные альтернативы
+- Короткие винты заменены на более длинные + печатные проставки
+- Крепление Raspberry Pi переведено с M3 на M2.5
+- Оптимизирована геометрия термовставок с попутным сокращением винтов
 
-It's not glamorous! But the payoff is a printer that gets ever closer to building itself.
+Это не гламурно! Но результат — принтер, который всё ближе к самостоятельной сборке.
 
-## A Genuinely Useful Tool
+## Действительно полезный инструмент
 
-All of these improvements translate to genuinely better prints. Rev E is capable of strong, reliable, repeatable
-outputs, even on long prints or with challenging materials. This machine has become a real daily driver.
+Все эти улучшения дают реально лучшую печать. Rev E способен на стабильные, надёжные, повторяемые
+результаты даже на долгих печатях или со сложными материалами. Эта машина стала настоящим ежедневным рабочим
+инструментом.
 
-## What's Next?
+## Что дальше?
 
-There are still frontiers I'm exploring:
+Есть ещё направления, которые я исследую:
 
-- Full direct drive: likely impossible within the current folding geometry, but still on my mind.
-- Vertical fine artifact (VFA) reduction: possibly belt-related; a 6 mm belt experiment is on the horizon.
+- **Полный direct drive**: вероятно, невозможен в текущей складной геометрии, но я всё ещё думаю об этом.
+- **Подавление VFA**: возможно, связано с ремнями; эксперимент с ремнём 6 мм на горизонте.
 
-No promises on timelines. This project has been a labor of passion, often at the expense of more practical
-opportunities. As I'm currently between jobs, but Patreon support sure helps.
+Никаких обещаний по срокам. Этот проект был трудом по любви, часто за счёт более практичных
+возможностей. Сейчас я в поиске работы, и поддержка Patreon очень помогает.
 
-## Time For You To Build One
+## Время построить свой
 
-If you've been waiting for a moment to start your build, this is it.
+Если вы ждали момента, чтобы начать сборку — он настал.
 
-Video breakdown, files, and community links are available on the site.
+Видео, файлы и ссылки на сообщество доступны на сайте.
 
 {% include button.liquid
 icon="link"
-title="Check out my Rev E documentation here!"
+title="Документация Rev E"
 link="/lemontron-rev-e/" %}

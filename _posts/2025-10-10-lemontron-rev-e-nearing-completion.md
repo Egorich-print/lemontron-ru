@@ -1,43 +1,40 @@
 ---
 layout: post
-title: Lemontron Rev E is Nearing Completion!
+title: Lemontron Rev E близится к завершению!
 categories: [ news ]
 thumbnail: /assets/content/rev-e-beta.jpg
 banner: /assets/content/rev-e-beta.jpg
 excerpt: |-
-  What you see is the Lemontron Rev E, building on the previous versions of Lemontron with the endgame Lemonstruder with a 4.5:1 gear reduction & 100% PTFE filament path and filament guide for the least amount of friction possible!
+  Представляем Lemontron Rev E, построенный на предыдущих версиях с финальным Lemonstruder с редукцией 4.5:1 и 100% PTFE трактом филамента для минимального трения!
 
 ---
 
-What you see is the Lemontron Rev E, building on the previous versions of Lemontron with...
+Представляем Lemontron Rev E, построенный на предыдущих версиях Lemontron с...
 
-1. **Endgame Lemonstruder** with a 4.5:1 gear reduction & 100% PTFE filament path and filament guide for the least
-   amount of friction possible!
-2. **Relocated tensioner** that unlocks extra rigidity
-3. **Quad fans**, potentially up to 16x more chassis cooling?!
-4. **Wraparound Tool Head**, a new cooling design for amazing overhang performance
-5. Literally _hundreds_ of other tiny tweaks improving fitment, further shaving the BOM, and increased rigidity
-   throughout
+1. **Endgame Lemonstruder** с редукцией 4.5:1 и 100% PTFE трактом филамента с направляющей для минимального трения!
+2. **Перенесённый тензионер** для дополнительной жёсткости
+3. **Четыре вентилятора**, потенциально до 16x больше обдува шасси?!
+4. **Охватывающая головка инструмента** — новый дизайн охлаждения для потрясающей производительности на свесах
+5. Буквально _сотни_ других мелких доработок, улучшающих посадку, ещё больше удешевляющих BOM и повышающих жёсткость
 
-## "Darn it, I just bought the parts for Rev D"
+## "Чёрт, я только что купил детали для Rev D"
 
-Good news! As long as you ordered your Endgame Lemonstruder parts, you have all the parts needed to complete the
-Rev E build (except for the new larger fans). All you'll have left over is a few screws.
+Хорошие новости! Если вы заказали детали Endgame Lemonstruder, у вас есть всё необходимое для сборки Rev E
+(кроме новых более крупных вентиляторов). У вас останется лишь несколько лишних винтов.
 
-## New website also
+## Новый сайт
 
-In preparation for Rev E, I've completely overhauled the website, opting to host the documentation for Rev A-D and Rev
-E! To do this, I've implemented a Library of BOM items, so my different projects can reference those items. A cool setup
-indeed!
+В преддверии Rev E я полностью переработал сайт, разместив документацию как для Rev A-D, так и для Rev E!
+Для этого я внедрил библиотеку BOM-позиций, чтобы разные проекты могли ссылаться на одни и те же детали. Удобная штука!
 
-## Want to check it out?
+## Хотите взглянуть?
 
-The BOM for Rev E is final, just click "Build yours" then select Rev E! Just remember, all that content is basically
-just hype for Rev E, not a complete documentation. The build guide doesn't even exist.
+BOM для Rev E готов — просто нажмите «Собери свой» и выберите Rev E! Помните, что весь контент — это
+скорее анонс Rev E, а не полная документация. Руководства по сборке пока даже нет.
 
-But for real, DM me and I might send you the files.
+Но если серьёзно, напишите мне в личку, и я, возможно, пришлю вам файлы.
 
 {% include button.liquid
 icon="link"
-title="Check out my Rev E documentation here!"
+title="Документация Rev E"
 link="/lemontron-rev-e/" %}
