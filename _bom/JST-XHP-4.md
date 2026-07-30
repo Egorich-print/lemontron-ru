@@ -4,7 +4,7 @@ title: JST XHP-4
 qty: 4
 orders: 10
 total: 0.81
-description: For Motors
+description: Для моторов
 new: true
 links:
   - vendor: Digikey
@@ -15,4 +15,4 @@ kofi: true
 optional: false
 category: Electronics
 ---
-4 are used to connect the motors to the mainboard.
+4 штуки используются для подключения моторов к плате управления.

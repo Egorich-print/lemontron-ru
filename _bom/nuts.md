@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Nuts
+title: Гайки
 description: M3
 qty: 10
 orders: 1
@@ -16,8 +16,8 @@ optional: false
 category: Hardware
 ---
 
-In the two outermost holes of the X rail, M3 nuts are inserted to secure the pullies with screws from behind.
+В двух крайних отверстиях направляющей X вставляются гайки M3 для фиксации шкивов винтами сзади.
 
-In the Y rail, the last hole has an M3 nut inserted as well, so that it can be secured from the underside of the chassis.
+В направляющей Y в последнее отверстие также вставляется гайка M3, чтобы её можно было закрепить с нижней стороны шасси.
 
-One M3 nut is also used in the optional spool holder.
+Одна гайка M3 также используется в опциональном держателе катушки.

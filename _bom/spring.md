@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Spring
+title: Пружина
 qty: 2
 orders: 1
 total: 1.37
-description: 6x3x10 Yellow
+description: 6x3x10 Жёлтая
 new: true
 links:
   - vendor: AliExpress
@@ -16,5 +16,4 @@ kofi: true
 optional: false
 category: Hardware
 ---
-
-Boing! Used in the extruder!
+Пружинит! Используется в экструдере!

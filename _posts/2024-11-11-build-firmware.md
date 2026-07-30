@@ -1,15 +1,11 @@
 ---
 layout: post
-title:  "How to build Klipper"
+title: "Как собрать Klipper"
 category: guide
 kofi: true
-thumbnail: /assets/guide/intro---sd-card.jpg
-permalink: /lemontron/:title
+thumbnail: /assets/guide/intro
 ---
-
-You can always download precompiled firmware, but building it yourself can be a good way to stay in control of the
-process, for example to enable or disable extra features. This guide will give you a basic understanding of how to build
-Klipper.
+Вы всегда можете скачать предварительно скомпилированную прошивку, но сборка самостоятельно может быть хорошим способом сохранить контроль над процессом, например, чтобы включить или отключить дополнительные функции. Это руководство даст вам базовое понимание того, как собрать Klipper.
 
 <div class="paragraph">
 {% include button.html
@@ -18,18 +14,18 @@ link = "/assets/downloads/klipper.uf2"
 %}
 </div>
 
-### Get up-to-date
+### Получите актуальную версию
 
-SSH into the Raspberry Pi and run the following commands:
+Подключитесь по SSH к Raspberry Pi и выполните следующие команды:
 
 ```bash
 sudo apt update
 sudo apt upgrade
 ```
 
-### Build firmware
+### Сборка прошивки
 
-We're going to build the firmware on the Raspberry Pi, and then flash it to the SKR Pico.
+Мы будем собирать прошивку на Raspberry Pi, а затем прошивать её на SKR Pico.
 
 ```bash
 cd klipper
@@ -38,12 +34,12 @@ make menuconfig
 make
 ```
 
-1. Select **Enable extra low-level configuration options**
-2. Select **Raspberry Pi RP2040**
-3. Select **Serial (on UART0 GPIO1/GPIO0)**
+1. Выберите **Enable extra low-level configuration options**
+2. Выберите **Raspberry Pi RP2040**
+3. Выберите **Serial (on UART0 GPIO1/GPIO0)**
 
-### Flash the SKR Pico
+### Прошивка SKR Pico
 
-1. Using your computer, download the `klipper.uf2` file from the `klipper/out` directory to your computer.
-2. Apply the jumper to the `BOOT` pins on the SKR Pico (located in the center, under the `TE` in `BIGTREETECH`).
-3. Hold down the `BOOT` button on the SKR Pico and connect the SKR Pico to your computer over USB-C.
+1. С помощью компьютера скачайте файл `klipper.uf2` из директории `klipper/out` на ваш компьютер.
+2. Установите перемычку на контакты `BOOT` на SKR Pico (расположены в центре, под буквами `TE` в `BIGTREETECH`).
+3. Удерживайте кнопку `BOOT` на SKR Pico и подключите SKR Pico к компьютеру через USB-C.

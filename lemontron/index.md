@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Build a Lemontron
+title: Собери Lemontron
 header_title: Lemontron
 kofi: true
 permalink: /lemontron/
@@ -8,31 +8,31 @@ permalink: /lemontron/
 
 {% include youtube-video.html id="n6l3GvkE4QU" %}
 
-Lemontron is a **DIY** project - there are no kits - you must buy the parts online and assemble them.
+Lemontron — это **DIY** проект — готовых наборов нет, вам нужно купить детали самостоятельно и собрать их.
 
-Watch the video, then follow the build guide below for the most up-to-date instructions.
+Посмотрите видео, затем следуйте инструкции по сборке ниже для получения актуальных указаний.
 
 <div class="paragraph btn-wrapper">
 {% include button.html 
 icon="looks_one"
-title="Download Lemontron" 
+title="Скачать Lemontron" 
 link="/lemontron/download/" %}
 
 {% include button.html
 icon="looks_two"
-title="Order the parts"
+title="Заказать детали"
 link="/lemontron/bom/" %}
 
 {% include button.html
 icon="looks_3"
-title="Follow the build guide"
+title="Инструкция по сборке"
 link="/lemontron/build-guide/" %}
 </div>
 
-## More Guides
+## Другие гайды
 
 {% include guides.html %}
 
 <br/>
-All Lemontron content is brand new, so it's subject to changes and fixes, which can be confusing if you are
-referencing them. If you have any questions, please reach out to me on Discord.
+Весь контент Lemontron новый, поэтому возможны изменения и исправления, что может сбивать с толку, если вы
+на них ссылаетесь. Если у вас есть вопросы, обращайтесь ко мне в Discord.

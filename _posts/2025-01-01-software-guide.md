@@ -1,29 +1,29 @@
 ---
 layout: post
-title: Software guide
+title: Руководство по программному обеспечению
 kofi: true
 thumbnail: /assets/guide/intro---sd-card.jpg
 permalink: /lemontron/software-guide/
 categories: guide
 ---
 
-Lemontron's official software stack is Mainsail OS on a Raspberry Pi.
+Официальный программный стек Lemontron — Mainsail OS на Raspberry Pi.
 
-## Prepare the SKR Pico
+## Подготовка SKR Pico
 
-Install a jumper on to the `BOOT` pins on the SKR Pico (located in the center, under the "TE"in "BIGTREETECH"). Then,
-hold down the `BOOT` button and connect the SKR
-Pico to your computer. Drag [this firmware file](/assets/downloads/klipper.uf2) to the PICO drive that appears. Remove
-the jumper. Good to go!
+Установите перемычку на контакты `BOOT` на SKR Pico (расположены в центре, под буквами "TE" в "BIGTREETECH"). Затем,
+удерживая кнопку `BOOT`, подключите SKR
+Pico к компьютеру. Перетащите [этот файл прошивки](/assets/downloads/klipper.uf2) на появившийся диск PICO. Снимите
+перемычку. Готово!
 
 {% include separator.html %}
 
-## Prepare the Raspberry Pi
+## Подготовка Raspberry Pi
 
-Burn Mainsail OS (64 bit) via [Raspberry Pi Imager](https://www.raspberrypi.com/software/) onto your SD Card, ensuring you've
-added your SSH key and WiFi settings.
+Запишите Mainsail OS (64 bit) через [Raspberry Pi Imager](https://www.raspberrypi.com/software/) на SD-карту, убедившись, что вы
+добавили свой SSH-ключ и настройки WiFi.
 
-Use SSH to access the Raspberry Pi's terminal and paste this:
+Подключитесь по SSH к терминалу Raspberry Pi и вставьте это:
 
 ```bash
 sudo apt update && sudo apt upgrade
@@ -31,24 +31,24 @@ cd ~/klipper/
 make menuconfig
 ```
 
-In the menu interface that appears...
+В появившемся меню...
 
-1. Change microcontroller architecture to RP2040
-2. Change communication interface to Serial
-3. Save Config
-4. Run `make` in the terminal
+1. Измените архитектуру микроконтроллера на RP2040
+2. Измените интерфейс связи на Serial
+3. Сохраните конфигурацию (Save Config)
+4. Запустите `make` в терминале
 
-## Configure Mainsail OS
+## Настройка Mainsail OS
 
-1. Open up the Raspberry Pi webpage by navigating to the network name of the Raspberry Pi in your browser. If you named
-   your printer "lemontron" then your URL would be `http://lemontron.local`
-2. Update everything!
-3. Click on the "Machine" tab (the last one) and upload [the config files](/assets/downloads/config-20241223-175652.zip).
+1. Откройте веб-страницу Raspberry Pi, перейдя к сетевому имени Raspberry Pi в вашем браузере. Если вы назвали
+   свой принтер "lemontron", то ваш URL будет `http://lemontron.local`
+2. Обновите всё!
+3. Нажмите на вкладку "Machine" (последнюю) и загрузите [файлы конфигурации](/assets/downloads/config-20241223-175652.zip).
 
-## Install AutoHotspot
+## Установка AutoHotspot
 
-AutoHotspot is a script that will automatically switch your Raspberry Pi between WiFi and Hotspot mode based on the
-presence of your home network.
-Check out
-the [AutoHotspot documentation](https://github.com/RaspberryConnect/AutoHotspot-Installer/tree/master/AutoHotspot-Setup/Autohotspot)
-for more information. Some AutoHotspot tutorials are outdated, you may need to replace the URL with "https://www.raspberryconnect.com/images/hsinstaller/AutoHotspot-Setup.tar.xz"
+AutoHotspot — это скрипт, который автоматически переключает ваш Raspberry Pi между режимами WiFi и точки доступа в зависимости от
+наличия вашей домашней сети.
+Ознакомьтесь
+с [документацией AutoHotspot](https://github.com/RaspberryConnect/AutoHotspot-Installer/tree/master/AutoHotspot-Setup/Autohotspot)
+для получения дополнительной информации. Некоторые руководства по AutoHotspot устарели; возможно, потребуется заменить URL на "https://www.raspberryconnect.com/images/hsinstaller/AutoHotspot-Setup.tar.xz"

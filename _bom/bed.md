@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Heated Bed
+title: С подогревом
 qty: 1
 orders: 1
 total: 49.99
-description: 
+description:
 new: false
 links:
   - vendor: KB3D
@@ -21,8 +21,8 @@ optional: false
 category: Positron
 ---
 
-You can choose PEI or glass beds. Glass beds are cool looking, but they are more expensive and not convenient like the PEI sheets.
+Вы можете выбрать PEI или стеклянный стол. Стеклянные столы выглядят красиво, но они дороже и не так удобны, как листы PEI.
 
-Positron community member Sample Name has done most of the hard core engineering work on the Positron heat beds.
+Участник сообщества Positron Sample Name проделал основную тяжелую инженерную работу над столами с подогревом для Positron.
 
-Avoid Muon3D beds-- they don't work!
+Избегайте столов Muon3D — они не работают!

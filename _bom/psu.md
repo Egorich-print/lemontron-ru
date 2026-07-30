@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Power Supply
+title: Блок питания
 qty: 1
 orders: 1
 total: 49.71
@@ -19,12 +19,10 @@ optional: false
 category: Electronics
 ---
 
-The following substitute PSU's also work: LOP-300-27, LOP-200-24, LOP-200-24.
-LOP and EPP variants are dimensionaly quite similar, but the EPP's are a bit taller.
+Следующие блоки питания также подходят: LOP-300-27, LOP-200-24, LOP-200-24.
+Варианты LOP и EPP довольно близки по габаритам, но EPP немного выше.
 
-If you are converting a JourneyMaker, you _can_ re-use the EPP-200-24 PSU, in fact the EPP model was used in the
-announcement video and is in my Lemontron. However, the transformers tend to be installed sloppily at a slant, which
-requires snipping off the top of the plastic casing to allow the top plates to sit flush.
+Если вы переделываете JourneyMaker, вы _можете_ повторно использовать БП EPP-200-24; фактически модель EPP использовалась в анонсирующем видео и стоит в моём Lemontron. Однако трансформаторы часто установлены небрежно, под наклоном, что требует среза верхней части пластикового корпуса, чтобы верхние пластины встали заподлицо.
 
 ## Required Modification
 

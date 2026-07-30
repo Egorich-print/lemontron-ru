@@ -4,7 +4,7 @@ title: JST XHP-3
 qty: 1
 orders: 1
 total: 0.14
-description: For Z-Probe
+description: Для Z-зонда
 new: true
 links:
   - vendor: Digikey
@@ -16,4 +16,4 @@ optional: false
 category: Electronics
 ---
 
-Used to connect the Z-Probe to the mainboard. 1 is used.
+Используется для подключения Z-зонда к плате управления. Используется 1 штука.

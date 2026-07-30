@@ -4,7 +4,7 @@ title: JST SVH-21T-P1.1
 qty: 4
 orders: 1
 total: 6.50
-description: PSU Connector Terminals
+description: Клеммы для разъёмов БП
 new: true
 links:
   - vendor: Digikey
@@ -18,4 +18,4 @@ optional: true
 category: Electronics
 ---
 
-Used on the connectors that plug into the PSU. 2 for the AC Input, 2 for the 24V DC Output.
+Используется в разъёмах, которые подключаются к блоку питания. 2 для входа AC, 2 для выхода 24V DC.

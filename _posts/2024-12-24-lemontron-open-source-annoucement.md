@@ -1,19 +1,16 @@
 ---
 layout: post
-title:  "Lemontron open source printer is ready to download"
+title: "Открытый принтер Lemontron готов к загрузке"
 categories: update
 thumbnail: /assets/content/lemontron-printing-a-lemon.jpg
 permalink: /news/:title
----
 
-After a year of development, the affordable 3d printer for Australians is finally here, with a build plate that's upside
-down, an ultra thin motion system mounted real low, and the flattest tool head you'll ever find.
+---
+После года разработки доступный 3D-принтер для австралийцев наконец-то здесь, с платформой для печати, которая перевёрнута вверх дном, ультратонкой системой перемещения, расположенной очень низко, и самой плоской головкой инструмента, которую вы когда-либо видели.
 
 {% include youtube-video.html id="n6l3GvkE4QU" %}
 
-Lemontron is the newest Positron-style printer, which means it's able to fold up and fit in a box of filament. It is the
-most cost-reduced and refined version yet, with a fully 3d printed chassis that you can now print at home, because the
-3MF and Fusion 360 project is now available to download!
+Lemontron — это новейший принтер в стиле Positron, что означает, что он может складываться и помещаться в коробку с филаментом. Это самая оптимизированная по стоимости и доработанная версия с полностью 3D-печатным корпусом, который теперь можно напечатать дома, потому что проект в 3MF и Fusion 360 доступен для загрузки!
 
 <div class="btn-wrapper">
 {% include button.html title="Build yours" link="/lemontron/" %}

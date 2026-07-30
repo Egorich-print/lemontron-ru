@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: MGW9C Z-Axis Rail
+title: Направляющая MGW9C по оси Z
 qty: 1
 orders: 1
 total: 21.00

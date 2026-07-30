@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: MGN12C Y-Axis Rail
+title: Направляющая MGN12C по оси Y
 qty: 1
 orders: 1
 total: 12.19
@@ -15,6 +15,6 @@ optional: false
 category: Hardware
 ---
 
-This is the medium sized rail in the BOM, which allows the tool head to move forward and backward.
+Это направляющая среднего размера в BOM, которая позволяет головке инструмента двигаться вперёд и назад.
 
 {% include tips/rails.html %}

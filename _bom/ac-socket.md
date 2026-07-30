@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: AC Socket
+title: Сетевая розетка
 qty: 1
 orders: 1
 total: 1.30
@@ -14,4 +14,4 @@ optional: false
 category: Electronics
 ---
 
-Also known as a "Figure 8" socket, it is commonly found in laptop power supplies.
+Также известна как розетка «Figure 8», обычно используется в блоках питания ноутбуков.

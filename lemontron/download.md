@@ -1,138 +1,134 @@
 ---
 layout: guide
-title: Download & print settings guide
-header_title: Download
-description: Settings & Materials
+title: Скачать и настроить печать
+header_title: Скачать
+description: Настройки и материалы
 category: Assembly
 kofi: true
 thumbnail: /assets/content/printed-parts.jpg
 permalink: /lemontron/download/
 ---
-
 <div class="paragraph btn-wrapper">
-   {% include button.html 
-   title="Download Lemontron"
+   {% include button.html
+   title="Скачать Lemontron"
    link=site.download_link
    icon="cloud_download"
    target="_blank" %}
 </div>
+{% include tip.html tip="Не забудьте масштабировать все ABS детали до ~100.5%!" %}
+- Поддержки? Какие поддержки? Lemontron не использует поддержки!
+- Для точности размеров используйте **высоту слоя 0.2mm** и **сопло 0.4mm**.
+- Верхние и нижние слои: Чтобы избежать заполнения на вертикальных элементах толщиной 1мм (например, верхние пластины), используйте 5 верхних
+  и 5 нижних слоёв.
+- Для максимально усиленного принтера используйте **50% Grid заполнения** и **8 периметров**, уменьшайте по своему
+  усмотрению.
+- При использовании моих настроек уйдёт 800-1000г филамента.
+- Ориентация большинства деталей подсказывается **каплевидными отверстиями**. Если сомневаетесь, сверяйтесь с файлом раскладки.
 
-{% include tip.html tip="Don't forget to scale all the ABS parts to ~100.5%!" %}
-
-- Supports? What supports? Lemontron does not use supports!
-- To ensure dimensional accuracy, use a **0.2mm layer height** and a **0.4mm nozzle**.
-- Top & bottom layers: To avoid infill on 1mm thick vertical features like the top plates, ensure your are using 5 top
-  layers and 5 bottom layers.
-- For an insanely buffed printer, use **50% Grid Infill** and **8 Perimeters**, and dial back according to your
-  preference.
-- Using my settings will use 800-1000g of filament.
-- Most parts have orientations implied by the **teardrop holes**. Always refer to the plated file if unsure.
-
-## Chassis Inventory & Materials
+## Шасси: перечень и материалы
 
 <ul class="inventory">
 {% include inventory-item.html
-title="Top Plates"
+title="Верхние пластины"
 id="top-plates"
-description="The top plates are mostly decorative, save for the Lemonstruder. Show off your printing
-abilities with a flashy filament and upload your results to the photo album."
+description="Верхние пластины в основном декоративные, за исключением Lemonstruder. Покажите свои навыки печати
+ярким филаментом и загрузите результаты в фотоальбом."
 preferred_material="PLA" %}
 
 {% include inventory-item.html
-title="Unibody Chassis"
+title="Монолитное шасси"
 id="chassis"
-description="The chassis should be made from a stiff material, and it does not experience savage heat. Therefore I would
-recommend PLA."
+description="Шасси должно быть из жёсткого материала, оно не подвергается сильному нагреву. Поэтому я рекомендую
+PLA."
 preferred_material="PLA" %}
 
 {% include inventory-item.html
-title="Mid Plates"
+title="Средние пластины"
 id="mid-plates"
-description="high temp material is required because these serve as the motor mounts."
+description="Требуется высокотемпературный материал, так как они служат креплением для моторов."
 preferred_material="ABS" %}
 
 {% include inventory-item.html
-title="Tensioner"
+title="Тензионер"
 id="tensioner"
-description="The tensioner experiences some torsion, so a drift-resistant material like CF-PETG is recommended."
+description="Тензионер испытывает кручение, поэтому рекомендуется устойчивый к деформации материал, например CF-PETG."
 preferred_material="CF-PETG"
 other_material="PLA" %}
 
 {% include inventory-item.html
 title="Lemonstruder"
 id="lemonstruder"
-description="Lemonstruder is made of two parts. It experiences compression from the spring, so a drift-resistant
-material with good dimensional accuracy is preferred."
+description="Lemonstruder состоит из двух частей. Он испытывает сжатие от пружины, поэтому предпочтителен материал с
+хорошей размерной точностью и устойчивостью к деформации."
 preferred_material="CF-PETG"
 other_material="PLA" %}
 
 {% include inventory-item.html
-title="Risers"
+title="Стойки"
 id="risers"
-description="Raspberry Pi mounts to these and they keep the SKR Pico pinned down. The material doesn't matter."
+description="К ним крепится Raspberry Pi, и они прижимают SKR Pico. Материал не имеет значения."
 preferred_material="ABS" %}
 
 {% include inventory-item.html
-title="Z-Tensioner"
+title="Z-Тензионер"
 id="z-tensioner"
-description="Does not experience much load, but does experience heat from the motor, so ABS is recommended."
+description="Не испытывает больших нагрузок, но нагревается от мотора, поэтому рекомендуется ABS."
 preferred_material="ABS" %}
 
 {% include inventory-item.html
-title="XY-Spacer"
+title="XY-Проставка"
 id="xy-spacer"
-description="This links the X and Y rails together to create the XY plane. A stiff material, resistant to warping and
-drift, would be ideal like CF-PETG."
+description="Соединяет X и Y рельсы, создавая XY-плоскость. Идеален жёсткий материал, устойчивый к деформации, например CF-PETG."
 preferred_material="CF-PETG"
 other_material="ABS" %}
 </ul>
 
-## Z-Axis Inventory
+## Z-Ось: перечень
 
 <ul class="inventory">
 {% include inventory-item.html
-title="Z-Axis"
+title="Z-Ось"
 id="z-axis"
-description="Choose any material for this part, just make sure it looks awesome."
+description="Выбирайте любой материал для этой детали, главное — чтобы выглядело отлично."
 preferred_material="PLA" %}
 
 {% include inventory-item.html
-title="Bed Bracket"
+title="Кронштейн стола"
 id="bracket"
-description="The bed bracket is made from two parts. A stiff material like CF-PETG would be ideal."
+description="Кронштейн стола состоит из двух частей. Жёсткий материал вроде CF-PETG будет идеален."
 preferred_material="CF-PETG"
 other_material="PLA" %}
 
 {% include inventory-item.html
-title="Bed Holder"
+title="Держатель стола"
 id="bed-holder"
-description="This is best printed in CF-PETG and the spine can be printed in whatever you want, I recommend matching
-the tool head materials."
+description="Лучше всего печатать из CF-PETG, а спинку можно из любого материала — рекомендую в тон
+головке инструмента."
 preferred_material="CF-PETG"
 other_material="PLA" %}
 
 {% include inventory-item.html
-title="Spool Holder"
+title="Держатель катушки"
 id="spool-holder"
-description="This has a captive nut, so make sure to add a pause! Layer adhesion is important here, so PLA is a good
-choice."
+description="В нём есть гайка-закладная, не забудьте добавить паузу! Адгезия слоёв важна, поэтому PLA — хороший
+выбор."
 preferred_material="PLA" %}
 </ul>
 
-## Tool Head Inventory
+## Головка инструмента: перечень
 
 <ul class="inventory">
 {% include inventory-item.html
-title="Tool Head & Clamp"
+title="Головка и зажим"
 id="tool"
-description="The tool head houses the hotend and thus must be printed in ABS. The clamp is a small part that holds the
-wires in."
+description="Головка вмещает хотэнд и поэтому должна быть напечатана из ABS. Зажим — маленькая деталь, удерживающая
+провода."
 preferred_material="ABS" %}
 
 {% include inventory-item.html
-title="Clip"
+title="Клипса"
 id="clip"
-description="Clips the belt to the tool end. Layer adhesion matters most, so I recommend PETG or PLA."
+description="Крепит ремень к головке. Адгезия слоёв критична, поэтому рекомендую PETG или PLA."
 preferred_material="PETG"
 other_material="PLA" %}
 </ul>

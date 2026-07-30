@@ -4,7 +4,7 @@ title: JST XHP-2
 qty: 4
 orders: 10
 total: 0.80
-description: For Z-Probe, Temp Sensor & Fans
+description: Для Z-зонда, датчика температуры и вентиляторов
 new: true
 links:
   - vendor: Digikey
@@ -16,4 +16,4 @@ optional: false
 category: Electronics
 ---
 
-Used for the Z-Probe (On the black & white wire), Temp Sensor and Fans.
+Используется для Z-зонда (на чёрном и белом проводе), датчика температуры и вентиляторов.

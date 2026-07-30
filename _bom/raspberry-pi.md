@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Rasberry Pi Zero 2 W
+title: Raspberry Pi Zero 2 W
 qty: 1
 orders: 1
 total: 18.30
-description: Computer
+description: Компьютер
 new: false
 links:
   - vendor: Raspberry pi

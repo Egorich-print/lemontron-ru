@@ -1,54 +1,26 @@
 ---
 layout: post
-title: "3d printing upside down changes nothing!"
+title: "3D-печать вверх ногами ничего не меняет!"
 categories: update guide
 thumbnail: /assets/content/upside-down-printing.jpg
 banner: /assets/content/upside-down-printing.jpg
 permalink: /news/:title
 ---
-
-3D printing continues to evolve, and one minor development is the concept of printing upside down. I investigated this
-idea because it provides a way to consolidate all the heavy components near the bottom.
-
-While the idea might sound unconventional, the actual printing experience remains the same. "But Lemontron", you say, "
-shouldn't the effects of gravity cause _some_ noticeable difference"?
-
-In Positron-style 3D printers like the V3.2, JourneyMaker, and Lemontron, this design is realized fully, and despite the
-orientation, the fundamental principles of 3D printing remain the same. The printer still follows the sliced model data
-layer by layer. The gravitational effects on the molten material are minimal because it solidifies almost instantly upon
-extrusion, whether it’s oriented upwards or downwards. You can even try this on any printer, go ahead and flip yours
-while it prints, you'll see it doesn't care!
-
-![3D Printing Upside Down](/assets/about/beauty-shot.jpg)
-
-## Supports Constrain Molten Filament, Not Defy Gravity
-
-A common misconception in 3D printing is that supports are primarily needed to prevent parts of the print from sagging
-or collapsing under gravity. In reality, supports are there to constrain the movement of molten filament during
-printing. When extruded, the filament is in a semi-liquid state and needs something to adhere to for accurate placement.
-Supports provide a temporary scaffold that guides the filament, ensuring it solidifies in the correct position.
-
-This understanding also clarifies why printing upside down doesn’t negate the need for supports. Since the primary role
-of supports is to provide a foundational surface to adhere to rather than to combat gravity, their function remains
-crucial regardless of the print orientation. Overhangs and bridges still require supports to maintain
-structural integrity during the printing process.
-
-## Completely Familiar Workflow
-
-Preparing models for printing upside down doesn’t change anything. The slicing software and settings for layer height,
-print speed, and temperature remain consistent with those of standard printers. The calibration process is familiar
-too—leveling the build plate, checking nozzle distances, and ensuring proper adhesion are all part of the routine.
-
-One might think that printing upside down could introduce issues with layer adhesion or print stability, but in
-practice, these concerns are negligible. Materials do bond effectively regardless of orientation.
-
-## Conclusion
-
-In essence, printing upside down offers nothing notable in terms of advantages or disadvantages. Understanding that
-supports are meant to constrain molten filament rather than solely counteract gravity highlights how fundamental 3D
-printing principles apply universally, regardless of orientation. At the end of the day, what orientation you printed a
-part in is barely a footnote, which is _kind of the whole point_!
-
-Overall, it’s a testament to the proper engineering and elimination of variables that such variations can exist without
-complicating the process. If you come in doubting upside down printing, I can just say you are the one printing upside
-down! 
+3D-печать продолжает развиваться, и одна из свежих идей — это концепция печати вверх ногами. Я исследовал эту
+идею, потому что она позволяет объединить все тяжёлые компоненты в нижней части.
+Хотя идея может показаться необычной, сам процесс печати остаётся неизменным. «Но Lemontron», — скажете вы, «
+разве эффекты гравитации не должны вызывать _какую-нибудь_ заметную разницу»?
+В Positron-стиле 3D-принтерах, таких как V3.2, JourneyMaker и Lemontron, эта конструкция полностью реализована, и, несмотря на
+ориентацию, фундаментальные принципы 3D-печати остаются теми же. Принтер по-прежнему следует данным sliced-модели
+слой за слоем. Гравитационные воздействия на расплавленный материал минимальны, поскольку он затвердевает почти мгновенно после
+экструзии, независимо от того, направлена она вверх или вниз. Вы даже можете попробовать это на любом принтере — переверните его
+во время печати, и вы увидите, что ему всё равно!
+![3D Печать вверх ногами](/assets/about/beauty-shot.jpg)
+## Поддержки сдерживают расплавленный филамент, а не противостоят гравитации
+Распространённое заблуждение в 3D-печати заключается в том, что поддержки в основном нужны для предотвращения провисания
+или обрушения частей модели под действием гравитации. В реальности поддержки нужны для сдерживания движения расплавленного филамента во время
+печати. При экструзии филамент находится в полужидком состоянии и ему требуется поверхность для адгезии.
+Поддержки обеспечивают временный каркас, который направляет филамент, гарантируя его застывание в правильном положении.
+Это понимание также проясняет, почему печать вверх ногами не отменяет необходимость в поддержках. Поскольку основная роль
+поддержек — обеспечить поверхность для адгезии, а не бороться с гравитацией, их функция
+остаётся критически важной независимо от ориентации печати.

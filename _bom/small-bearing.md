@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Small Bearing
+title: Маленький подшипник
 qty: 3
 orders: 1
 total: 2.32
@@ -14,8 +14,6 @@ kofi: true
 optional: false
 category: Hardware
 ---
-
-A single 683ZZ bearing is used in the Lemonstruder. It exerts pressure on the filament to help the extruder drive gear
-to sufficiently grip the filament. Dimensions are 3x7x3.
-
-This bearing is also used in the bearing tower to guide the lower belt path.
+Один подшипник 683ZZ используется в Lemonstruder. Он давит на филамент, помогая приводному колесу экструдера
+достаточно захватывать филамент. Размеры: 3x7x3 мм.
+Этот подшипник также используется в башне подшипников для направления нижнего хода ремня.

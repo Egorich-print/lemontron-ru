@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Wire Sleeve
+title: Опрессовка проводов
 qty: 1
 orders: 1
 total: 1.89

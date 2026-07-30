@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Edge Connector
+title: Краевой разъем
 qty: 1
 orders: 1
 total: 1.49
@@ -9,17 +9,17 @@ new: false
 links:
   - vendor: AliExpress
     url: https://www.aliexpress.us/item/2255801041975380.html
-    note: 2x3 6 Pin, Straight Connector
+    note: 2x3 6 Pin, прямой разъем
   - vendor: LCSC
     url: https://www.lcsc.com/product-detail/Card-Edge-Connectors_WingTAT-ED06BGFBK_C5173287.html
-    note: Better consistency and quality
+    note: Лучшее качество и стабильность
 kofi: true
 optional: false
 category: Electronics
 ---
 
-The edge connector is a 2x3 6 pin, straight connector. It is used to electrically connect the edge of the heat bed to
-the SKR PICO.
+Краевой разъем — это прямой разъем 2x3 на 6 контактов. Он используется для электрического соединения края
+стола с подогревом с SKR PICO.
 
-The LCSC one is used by Voxolite and LDO, but I've not had any issues with the AliExpress one. Parts other than these are known to be less wide
-and require filing the PCB edge to fit.
+Разъем от LCSC используется Voxolite и LDO, но у меня не было проблем с разъемом с AliExpress.
+Другие детали, кроме этих, как известно, менее широкие и требуют подпиливания края PCB для подгонки.

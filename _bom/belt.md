@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Belt
+title: Ремень
 qty: 1
 orders: 1
 total: 3.49
@@ -21,12 +21,12 @@ optional: false
 category: Hardware
 ---
 
-GT2 refers to the type of tooth profile on the belt. GT2 belts have a rounded tooth profile. This type of profile
-minimizes backlash (the slight movement in a system when the direction is reversed). The 3mm width is uncommon, which is
-why you'll typically see these 3mm belts from small manufacturers.
+GT2 относится к типу профиля зуба на ремне. Ремни GT2 имеют округлый профиль зуба. Такой профиль
+минимизирует люфт (небольшое перемещение в системе при смене направления). Ширина 3mm нестандартна, поэтому
+такие ремни обычно можно найти у небольших производителей.
 
-The 1.9m length is a little more than needed.
+Длина 1.9m немного больше, чем необходимо.
 
-## Technical Drawing
+## Технический чертеж
 
-![Belt Diagram](/assets/content/belt-diagram.png)
+![Схема ремня](/assets/content/belt-diagram.png)

@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: MGN9C X-Axis Rail
+title: Направляющая MGN9C по оси X
 qty: 1
 orders: 1
 total: 9.41
@@ -16,11 +16,10 @@ optional: false
 category: Hardware
 ---
 
-The smallest rail in the BOM allows the tool head to travel left and right.
+Самая маленькая направляющая в BOM позволяет головке инструмента двигаться влево и вправо.
 
 ## Required Modification
 
-Trim off one hole! Suggested to use a [Dremel](https://www.amazon.com/dp/B0D2D28FSV?&tag=lemontron-20) & cutoff wheel or
-a hacksaw. The rail will wind up around 230mm.
+Отрежьте одно отверстие! Рекомендуется использовать [Dremel](https://www.amazon.com/dp/B0D2D28FSV?&tag=lemontron-20) с отрезным кругом или ножовку. Направляющая получится около 230 мм.
 
 {% include tips/rails.html %}

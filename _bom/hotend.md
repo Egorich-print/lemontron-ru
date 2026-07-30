@@ -1,12 +1,12 @@
 ---
 layout: bom
-title: Hotend
+title: Хотэнд
 qty: 1
 orders: 1
 total: 75.99
-description: 
+description:
 new: false
-links: 
+links:
   - vendor: KB3D
     url: https://kb-3d.com/store/positron/1553-ldo-90-hotend-kit-for-positron-v32-3d-printer-1725633746505.html
   - vendor: 3DJake
@@ -22,10 +22,10 @@ optional: false
 category: Positron
 ---
 
-90 Degree Hotend Kit for the Positron V3.2 3D Printer Kit. From the community trusted LDO Motors. Includes heater,
-bimetallic heat break, and 0.4mm nozzle.
+90-градусный хотэнд для 3D-принтера Positron V3.2. От проверенного сообществом LDO Motors. Включает нагреватель,
+биметаллический хотэнд и сопло 0.4 мм.
 
-Before you get shocked by the price ($75), it’s in a its own class. It comes with a functional bimetal heat
-break, has a killer design, and features an insane 75-watt heater. Plus, it’s from LDO.
+Прежде чем пугаться цены ($75), он в своем классе. Он поставляется с функциональным биметаллическим
+хотэндом, имеет убийственный дизайн и оснащен безумным нагревателем на 75 ватт. Плюс, он от LDO.
 
-That said, you can still use any tool head you want! If you have a JourneyMaker you can reuse that one.
+Тем не менее, вы можете использовать любую инструментальную головку! Если у вас есть JourneyMaker, вы можете использовать его.

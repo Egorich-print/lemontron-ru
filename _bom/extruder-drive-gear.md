@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Extruder Drive Gear
+title: Приводная шестерня экструдера
 qty: 1
 orders: 1
 total: 2.07
@@ -8,16 +8,18 @@ new: true
 links:
   - vendor: AliExpress
     url: https://www.aliexpress.us/item/2251832783805221.html
-    note: 5mm bore, 7mm OD, 1.5mm pitch
+    note: Отверстие 5 мм, наружный диаметр 7 мм, шаг 1.5 мм
 kofi: true
 optional: false
 category: Hardware
 modification: true
 ---
 
-This is a generic BondTech style extruder drive gear, the primary component of the Lemonstruder. It is a 5mm bore gear
-with a 7mm outer diameter. It is made of stainless steel and has a 1.5mm pitch.
+Это стандартная приводная шестерня экструдера в стиле BondTech, основной компонент Lemonstruder.
+Это шестерня с отверстием 5 мм и внешним диаметром 7 мм. Она изготовлена из нержавеющей стали
+и имеет шаг 1.5 мм.
 
-## Required Modifications
+## Требуемые доработки
 
-Shorten the extruder gear by cutting off the gears on the bottom, not too high - retain use of the grub screw.
+Укоротите шестерню экструдера, срезав зубцы снизу, но не слишком высоко — сохраните возможность
+использования установочного винта.

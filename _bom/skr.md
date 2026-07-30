@@ -4,7 +4,7 @@ title: SKR PICO
 qty: 1
 orders: 1
 total: 32.00
-description: Klipper Controller Board
+description: Плата управления Klipper
 new: false
 links:
   - vendor: AliExpress
@@ -13,20 +13,14 @@ kofi: true
 optional: false
 category: Electronics
 ---
-
-The **SKR Pico** is a compact control board. Manufactured by [BIGTREETECH](https://bigtree-tech.com/), a well-known
-company in the 3D printing community, the SKR Pico is popular for its small form factor.
-
-## Pinout Diagram
-
-![SKR Pico Pinout](/assets/content/skr-pico-pinout.png)
-
-## Lemontron Wiring
-
-You can also reference the Lemontron Klipper config file download to get these wiring details.
-
-- TH0: Extruder Thermistor
-- TH1: Bed Thermistor
-- FAN0: Chassis Fan
-- FAN1: Hotend Fan
-- FAN2: Part Cooling Fan
+**SKR Pico** — компактная плата управления. Произведённая [BIGTREETECH](https://bigtree-tech.com/), известной
+компанией в сообществе 3D-печати, SKR Pico популярна благодаря своему малому форм-фактору.
+## Схема распиновки
+![Распиновка SKR Pico](/assets/content/skr-pico-pinout.png)
+## Подключение Lemontron
+Вы также можете обратиться к конфигурационному файлу Klipper Lemontron для получения подробной информации о подключении.
+- TH0: Термистор экструдера
+- TH1: Термистор стола
+- FAN0: Вентилятор шасси
+- FAN1: Вентилятор хотэнда
+- FAN2: Вентилятор обдува детали

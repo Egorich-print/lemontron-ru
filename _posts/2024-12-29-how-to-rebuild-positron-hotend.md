@@ -1,49 +1,49 @@
 ---
 layout: post
-title:  "How to rebuild the Positron 90 Hotend"
+title:  "Как перебрать хотэнд Positron 90"
 categories: guide
 thumbnail: /assets/guide/hotend.jpg
 banner: /assets/guide/hotend.jpg
 permalink: /lemontron/:title
 ---
 
-Despite its savage heat, high flow rate, solid engineering & high quality construction, there is one an issue with the Positron 90
-hotend! It ships from the factory loose, causing leaking and horrible results before you tighten it up. It's absolutely
-imperative that you rebuild the hotend _before_ you use it.
+Despite its savage heat, high flow rate, solid engineering & high quality construction, there is one issue with the Positron 90
+хотэнд! Он поставляется с завода незатянутым, что вызывает протечки и ужасные результаты, пока вы его не затянете. Крайне
+важно перебрать хотэнд _до_ его использования.
 
 <ol class="steps">
     {% include step.html
-    title = "Remove retaining screw"
+    title = "Открутите фиксирующий винт"
     image = "hotend---remove-retaining-screw.jpg"
-    content = "Remove the M2.5 screw that retains the thermistor & sock." %}
+    content = "Открутите винт M2.5, который удерживает термистор и носок." %}
 
     {% include step.html
-    title = "Remove the sock"
+    title = "Снимите носок"
     image = "hotend---remove-sock.jpg"
-    content = "Pull off the sock." %}
+    content = "Стяните носок." %}
 
     {% include step.html
-    title = "Remove the clip"
+    title = "Снимите клипсу"
     image = "hotend---remove-clip.jpg"
-    content = "Unscrew the screws holding on the clip." %}
+    content = "Открутите винты, держащие клипсу." %}
 
     {% include step.html
-    title = "Remove the heater"
+    title = "Снимите нагреватель"
     image = "hotend---remove-heater.jpg"
-    content = "Fully remove the heater and clip." %}
+    content = "Полностью снимите нагреватель и клипсу." %}
 
     {% include step.html
-    title = "Pull out the thermister"
+    title = "Вытащите термистор"
     image = "hotend---remove-thermistor.jpg"
-    content = "It will slide out without force." %}
+    content = "Он выскользнет без усилия." %}
 
     {% include step.html
-    title = "Pull out the heat break"
+    title = "Вытащите хотбрейк"
     image = "hotend---remove-heat-break.jpg"
-    content = "This weird cone-shaped copper bimetallic heat break is quite amazing." %}
+    content = "Этот странный конусообразный медный биметаллический хотбрейк — довольно удивительная вещь." %}
 
     {% include step.html
-    title = "Tighten the heat break"
+    title = "Затяните хотбрейк"
     image = "hotend---tighten-heat-break.jpg"
     content = "Using a 5mm wrench, tighten the heat break carefully! The heat break is copper (a ductile material). I had to shim the wrench with a 0.2 shim to avoid mangling it." %}
 
@@ -51,21 +51,21 @@ imperative that you rebuild the hotend _before_ you use it.
     title = "Apply boron nitride to the heat break"
     image = "hotend---apply-boron-nitride-to-heat-break.jpg"
     optional = true
-    content = "This is completely optional! Don't feel bad if you don't do it, I just can't resist while it's torn down." %}
+    content = "Это совершенно опционально! Не переживайте, если не сделаете этого, я просто не могу удержаться, пока он разобран." %}
 
     {% include step.html
     title = "Apply boron nitride to the heater"
     image = "hotend---apply-boron-nitride-to-heater.jpg"
     optional = true
-    content = "Also completely optional. I am told that the heat transfers fine without the paste." %}
+    content = "Тоже совершенно опционально. Мне говорили, что теплопередача отличная и без пасты." %}
 
     {% include step.html
     title = "Reattach heater and clip"
     image = "hotend---reattach-heater-and-clip.jpg"
-    content = "Reattach the heater and clip, applying equal pressure to both screws. Do not over-tighten." %}
+    content = "Установите нагреватель и клипсу обратно, прикладывая равномерное давление к обоим винтам. Не перетягивайте." %}
 
     {% include step.html
     title = "Insert thermistor and replace sock"
     image = "hotend---insert-thermistor.jpg"
-    content = "Reattach the thermister and sock and replace the retaining screw." %}
+    content = "Установите термистор и носок обратно и верните фиксирующий винт на место." %}
 </ol>

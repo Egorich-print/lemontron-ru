@@ -14,4 +14,4 @@ optional: false
 category: Electronics
 ---
 
-For Motors, Z-Probe, Sensor Wires, etc. Approximately 27 are used in the build.
+Для моторов, Z-зонда, проводов датчиков и т.д. В сборке используется примерно 27 штук.

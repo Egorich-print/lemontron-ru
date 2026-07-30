@@ -16,9 +16,7 @@ optional: false
 category: Electronics
 ---
 
-The MicroProbe V2.0 is an ABL sensor, meaning it is used to automatically detect and compensate for tilt in the build
-surface. This helps ensure that the first layer of a print is laid down
-perfectly, which is crucial for print adhesion and overall print quality.
+MicroProbe V2.0 — это датчик ABL, используемый для автоматического обнаружения и компенсации наклона поверхности стола. Это помогает гарантировать, что первый слой печати ложится идеально, что критически важно для адгезии и общего качества печати.
 
 ## Accuracy
 
@@ -27,8 +25,7 @@ perfectly, which is crucial for print adhesion and overall print quality.
 
 ## Required Modification
 
-**You need to chamfer the bottom of the probe so that you can use the two M2.5 countersink screws.** It really is that
-compact that it requires shaving a literal millimeter.
+**Вам нужно снять фаску с нижней части зонда, чтобы можно было использовать два винта M2.5 с потайной головкой.** Он настолько компактный, что требуется снять буквально один миллиметр.
 
 ## Technical Drawing
 

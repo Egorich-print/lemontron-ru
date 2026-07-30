@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Z-Axis Drive Belt
+title: Ремень оси Z
 qty: 1
 orders: 1
 total: 0.99
-description: Closed loop belt - 2GT 160mm length, 6mm width
+description: Замкнутый ремень — 2GT, длина 160mm, ширина 6mm
 new: true
 links:
   - vendor: AliExpress

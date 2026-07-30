@@ -1,18 +1,18 @@
 ---
 layout: guide
-title: Order the parts
-header_title: BOM
+title: Заказать детали
+header_title: Список деталей
 kofi: true
 thumbnail: /assets/guide/intro---print-the-parts.jpg
 permalink: /lemontron/bom/
 ---
 
-This comprehensive list includes all the parts required to assemble a Lemontron 3D printer. Parts that need
-additional processing are marked with MOD.
+Этот полный список включает все детали, необходимые для сборки 3D-принтера Lemontron. Детали, требующие
+дополнительной обработки, отмечены пометкой MOD.
 
 <div class="paragraph">
-    {% include button.html title="Download CSV" icon="cloud_download" link="/lemontron/exports/bom.csv" %}
-    {% include button.html title="Tools Needed" icon="carpenter" link="/lemontron/tools-needed/" %}
+    {% include button.html title="Скачать CSV" icon="cloud_download" link="/lemontron/exports/bom.csv" %}
+    {% include button.html title="Нужные инструменты" icon="carpenter" link="/lemontron/tools-needed/" %}
 </div>
 
 {%- assign total_new = 0 -%}
@@ -32,22 +32,22 @@ additional processing are marked with MOD.
 {%- assign total_price = total_price | plus: screw.total -%}
 {%- endfor -%}
 
-## Positron Parts
+## Детали Positron
 
 {% assign positron = bom_required | where: "category", "Positron" %}
 {% include bom_list.html items=positron %}
 
-## Hardware
+## Метизы
 
 {% assign hardware = bom_required | where: "category", "Hardware" %}
 {% include bom_list.html items=hardware %}
 
-## Electronics
+## Электроника
 
 {% assign electronics = bom_required | where: "category", "Electronics" %}
 {% include bom_list.html items=electronics %}
 
-## Optional Upgrades
+## Опциональные улучшения
 
 {% assign bom_optional = bom_sorted | where: "optional", true %}
 {% include bom_list.html items=bom_optional %}
@@ -57,16 +57,16 @@ additional processing are marked with MOD.
 {%- assign screws_price = screws_price | plus: screw.total -%}
 {%- endfor -%}
 
-## Screws (${{screws_price}})
+## Винты (${{screws_price}})
 
-This screw list is subject to further optimization.
+Этот список винтов может быть оптимизирован.
 
 {% include screws_list.html %}
 
-The **NEW** badge is for current owners of a [JourneyMaker](/lemontron/lemontron-journeymaker-origins) who wish to
-convert it to a
-Lemontron. The cost for the **NEW** parts is **${{total_new}}**, plus another [stepper motor](/lemontron/bom/stepper).
-If you're converting a JourneyMaker, you can re-use your entire tool head, so you don't need to buy
-the [positron one](/lemontron/bom/hotend) but it's a big upgrade.
+Значок **NEW** предназначен для владельцев [JourneyMaker](/lemontron/lemontron-journeymaker-origins), которые хотят
+превратить его в
+Lemontron. Стоимость **NEW** деталей составляет **${{total_new}}**, плюс ещё один [шаговый мотор](/lemontron/bom/stepper).
+Если вы переделываете JourneyMaker, вы можете использовать свою головку инструмента повторно — покупать
+[горячую часть от Positron](/lemontron/bom/hotend) не обязательно, но это большое улучшение.
 
-## Total: **${{total_price}}**
+## Итого: **${{total_price}}**

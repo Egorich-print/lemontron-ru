@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: M3 Medium Shims
+title: Средние шайбы M3
 qty: 10
 orders: 1
 total: 1.15

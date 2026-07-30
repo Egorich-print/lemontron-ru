@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: 18 AWG Silicone Wire
+title: Силиконовый провод 18 AWG
 qty: 1
 orders: 1
 total: 1.22
-description: 2m (2 Pin Black-Red)
+description: 2м (2 провода Black-Red)
 new: false
 links:
   - vendor: AliExpress
@@ -15,5 +15,5 @@ optional: false
 category: Electronics
 ---
 
-18 AWG silicone wire is a medium-gauge, highly flexible, and heat-resistant wire with a diameter of approximately 1.02
-mm (0.0403 inches). 18 AWG wire can safely carry up to 16 amps.
+Силиконовый провод 18 AWG — это провод среднего сечения, очень гибкий и термостойкий, диаметром примерно 1.02
+мм (0.0403 дюйма). Провод 18 AWG может безопасно передавать до 16 ампер.

@@ -1,70 +1,70 @@
 ---
 layout: post
-title:  "How to calibrate"
+title:  "Как выполнить калибровку"
 categories: guide
 thumbnail: /assets/guide/calibration---adjust-screw.jpg
 permalink: /lemontron/how-to-calibrate/
 ---
 
-Once your Lemontron is assembled, you must do a one-time calibration! This is a very important step to ensure that your
-bed mesh has a good starting point. Yes, your bed will change when you're out on the go, but the probe will make up for
-any small variations.
+После сборки Lemontron необходимо выполнить разовую калибровку! Это очень важный шаг, чтобы ваша
+сетка стола (bed mesh) имела хорошую начальную точку. Да, ваш стол будет меняться в дороге, но щуп компенсирует
+небольшие отклонения.
 
-All good prints start with a level bed, meaning the bed is almost parallel to the rails. This is a one-time process, you should
-only need to do it again if it gets knocked out of alignment.
+Все хорошие отпечатки начинаются с выровненного стола — стол почти параллелен направляющим. Это разовый процесс, вам нужно
+повторить его только при нарушении выравнивания.
 
 <ol class="steps">
 {% include step.html
-title="Home the printer"
+title="Отпаркуйте принтер"
 image="calibration---home.png"
-content="Click the home button."
+content="Нажмите кнопку Home."
 %}
 
 {% include step.html
-title="Move the tool head"
+title="Переместите головку"
 image="calibration---xy.png"
-content="Move the tool head to X=105 and Y=5."
+content="Переместите головку в X=105 и Y=5."
 %}
 
 {% include step.html
-title="Lower the bed"
+title="Опустите стол"
 image="calibration---z.png"
-content="Lower the bed to Z=0."
+content="Опустите стол до Z=0."
 %}
 
 {% include step.html
-title="Disengage the motors"
+title="Отключите моторы"
 image="calibration---disengage.png"
-content="When the motors are energized, it's hard to move them by hand. Click the button to cut the power to the
-motors."
+content="Когда моторы под напряжением, их трудно двигать вручную. Нажмите кнопку, чтобы отключить питание
+моторов."
 %}
 
 {% include step.html
-title="Insert paper"
+title="Вставьте бумагу"
 image="calibration---insert-paper.jpg"
-content="Insert a piece of paper on top of the nozzle."
+content="Вставьте лист бумаги поверх сопла."
 %}
 
 {% include step.html
-title="Twist the lead screw by hand"
+title="Поверните ходовой винт вручную"
 image="calibration---twist-lead-screw.jpg"
-content="Twist the lead screw so that the paper can move but just barely starting to resist dragging."
+content="Поворачивайте ходовой винт так, чтобы бумага могла двигаться, но только начинала оказывать сопротивление."
 %}
 
 {% include step.html
-title="Move the tool head"
+title="Переместите головку"
 image="calibration---move-front-left.jpg"
-content="Using your hand move the tool head to the front left corner."
+content="Рукой переместите головку в передний левый угол."
 %}
 
 {% include step.html
-title="Adjust the screw"
+title="Отрегулируйте винт"
 image="calibration---adjust-screw.jpg"
-content="Adjust the screw repeatedly testing with the paper until it just barely drags."
+content="Регулируйте винт, многократно проверяя бумагой, пока она не будет слегка задевать."
 %}
 
 {% include step.html
-title="Repeat on the other side"
+title="Повторите с другой стороны"
 image="calibration---repeat-right.jpg"
 content="Repeat the process on the front right corner. Now the bed is level! Remove the paper."
 %}
@@ -72,8 +72,8 @@ content="Repeat the process on the front right corner. Now the bed is level! Rem
 
 ## Z-offset calibration
 
-With a levelled bed, you can calibrate the Z offset. This is known as the distance between the probe tip and the
-nozzle tip, and is needed to position the nozzle correctly. Many issues can be traced back to an incorrect Z offset!
+После выравнивания стола можно откалибровать Z offset. Это расстояние между кончиком щупа и
+кончиком сопла, необходимое для правильного позиционирования сопла. Многие проблемы связаны с неправильным Z offset!
 
 <ol class="steps">
 {% include step.html
@@ -98,10 +98,10 @@ just barely drags."
 {% include step.html
 title="Save"
 image="calibration---save.png"
-content="Press the save icon. This will lock in your Z offset, which is the distance between the probe tip and nozzle
+content="Нажмите значок сохранения. Это зафиксирует ваш Z offset — расстояние между кончиком щупа и соплом.
 tip."
 %}
 </ol>
 
 Your Lemontron is now calibrated and ready to print. You should only need to come back and do it again if your Lemontron
-gets knocked around or you change the bed, nozzle, or probe.
+собьётся или вы замените стол, сопло или щуп.

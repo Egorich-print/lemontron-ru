@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: M3 Small Shims
+title: Маленькие шайбы M3
 qty: 10
 orders: 1
 total: 1.15

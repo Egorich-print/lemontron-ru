@@ -1,11 +1,11 @@
 ---
 layout: post
-title:  "3rd Prototype"
+title: "3-й Прототип"
 categories: update video
 thumbnail: /assets/posts/2024-11-11.jpg
 permalink: /news/:title
----
 
-Development of the Positron 3D printer unibody chassis continues with the 3rd prototype of the Lemontron. Now that it's printing, Lemontron delivers on previous promises and then some!
+---
+Разработка цельного корпуса (unibody chassis) 3D-принтера Positron продолжается с 3-м прототипом Lemontron. Теперь, когда он печатает, Lemontron выполняет предыдущие обещания и даже больше!
 
 {% include youtube-video.html id="jw9OEQeSKPE" %}

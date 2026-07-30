@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Drive Pulleys
+title: Ведущие шкивы
 qty: 4
 orders: 4
 total: 4.16
@@ -15,6 +15,6 @@ optional: false
 category: Hardware
 ---
 
-A compact design that locates the grub screw inside of the teeth area, enabling this printer to be possible.
+Компактная конструкция, в которой установочный винт расположен внутри области зубьев, что делает этот принтер возможным.
 
-KB3D sales a Positron-specific pulley that separates the grub screw and teeth areas. These do not work with the Lemontron.
+KB3D продает шкив для Positron, в котором зоны установочного винта и зубьев разделены. Они не работают с Lemontron.

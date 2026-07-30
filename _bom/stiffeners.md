@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Stiffeners
+title: Усилители
 qty: 4
 orders: 2
 total: 6.96
-description: 
+description:
 new: true
 links:
   - vendor: AliExpress
@@ -13,5 +13,4 @@ kofi: true
 optional: true
 category: Hardware
 ---
-
-You can insert two **M4 45mm** and two **M5 80mm** screws to stiffen the frame. These aren't required but they help chassis rigidity.
+Вы можете вставить два винта **M4 45mm** и два **M5 80mm** для усиления рамы. Они не обязательны, но помогают жёсткости шасси.

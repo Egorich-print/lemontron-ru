@@ -1,55 +1,55 @@
 ---
 layout: post
-title: Tools needed
-description: Affiliate links!
+title: Необходимые инструменты
+description: Партнёрские ссылки!
 categories: guide
 kofi: true
 thumbnail: /assets/guide/bed-holder---attach-spine.jpg
 permalink: /lemontron/:title/
 ---
 
-These tools are needed to build the Lemontron. You may already have some of them, but if not, you can buy them
-through these Amazon affiliate links!
+Эти инструменты нужны для сборки Lemontron. Возможно, некоторые из них у вас уже есть, но если нет, вы можете купить их
+по этим партнёрским ссылкам Amazon!
 
-## Screw Drivers
+## Отвёртки
 
-The Lemontron benefits from deep integration and thus only M3 (2mm Hex Bit) and a few M2.5 are used. I
-recommend having a dedicated high quality M3 screwdriver, plus a bit for your drill. Add a countersink bit to clean up
-the printed countersinks and to add countersinks to the probe.
+Lemontron выигрывает от глубокой интеграции, поэтому используются только M3 (2mm Hex Bit) и несколько M2.5. Я
+рекомендую иметь качественную отвёртку M3, плюс биту для дрели. Добавьте зенковку для обработки
+напечатанных зенковок и для добавления зенковок на щуп.
 
 <div class="bom-list">
 {% include tool-item.html
-title = "Drill"
+title = "Дрель"
 amazon = "B003BEE2LU"
 image = "https://m.media-amazon.com/images/I/61DA7ZmQYSL._AC_SL1344_.jpg"
 %}
 {% include tool-item.html
-title = "Driver Bit"
+title = "Бита"
 amazon = "B001553HD6"
 image = "https://m.media-amazon.com/images/I/516vhCine0L._SS284_.jpg"
 %}
 {% include tool-item.html
-title = "Screw Driver"
+title = "Отвёртка"
 amazon = "B00365EYJO"
 image = "https://c.media-amazon.com/images/I/41uY2ozOLLL._AC_SX679_.jpg"
 %}
 {% include tool-item.html
-title = "Allen Keys"
+title = "Шестигранники"
 amazon = "B083BGVMB8"
 image = "https://m.media-amazon.com/images/I/61dimk22KQL._AC_SX679_.jpg"
 %}
 {% include tool-item.html
-title = "Countersink"
+title = "Зенковка"
 amazon = "B00LLGSZGS"
 image = "https://m.media-amazon.com/images/I/51H9zNxZ0kL._AC_SL1050_.jpg"
 %}
 </div>
 
-## 3D Printing Tools
+## Инструменты для 3D-печати
 
-You will need a modern, enclosed 3D printer to print the Lemontron parts. Razors for scraping. A craft knife for tidying
-blemishes. Supa glue for the Lemonstruder parts (the "liquid" one not the thick one). And tape for holding down the
-pesky wires.
+Вам понадобится современный закрытый 3D-принтер для печати деталей Lemontron. Ле́звия для зачистки. Канцелярский нож для подчистки
+дефектов. Суперклей для деталей Lemonstruder ("жидкий", не густой). И скотч для фиксации
+надоедливых проводов.
 
 <div class="bom-list">
 {% include tool-item.html
@@ -77,7 +77,7 @@ image = "https://m.media-amazon.com/images/I/81uQsI8mtuL._AC_SL1500_.jpg"
 ## Electrical Tools
 
 A soldering iron is needed for soldering the edge connector and other wires. For the
-motors, you'll need some wire cutters and a crimper. You may try your luck with a soldering iron.
+моторов, вам понадобятся кусачки и кримпер. Можете попробовать удачу с паяльником.
 
 <div class="bom-list">
 {% include tool-item.html
@@ -100,7 +100,7 @@ image = "/assets/content/pinecil.jpg"
 ## Trimming Tools
 
 The motor shafts and X-Axis rail must be shortened. A Dremel with a cutoff wheel is recommended. Flush cutters are also
-required, but 3d printers tend to come with those.
+обязательны, но 3D-принтеры обычно поставляются с ними.
 
 <div class="bom-list">
 {% include tool-item.html

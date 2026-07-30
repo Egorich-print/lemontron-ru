@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: Toolhead PCB
+title: PCB головки
 qty: 1
 orders: 1
 total: 24.98
-description: Breakout PCB v1.3
+description: Плата расширения v1.3
 new: false
 links: 
   - vendor: PCBWay
@@ -14,13 +14,13 @@ optional: true
 category: Electronics
 ---
 
-This simple little breakout board enhances the fun of assembling the Lemontron Tool Head. This board sits on the
-aluminum heat sink and provides pads to solder each component to. You can always build a Lemontron Tool Head without it,
-but manual wire management in such a small area can be frustrating.
+Эта простая маленькая плата расширения делает сборку головки инструмента Lemontron более увлекательной. Плата устанавливается на
+алюминиевый радиатор и предоставляет площадки для пайки каждого компонента. Вы всегда можете собрать головку Lemontron и без неё,
+но ручное управление проводами в таком маленьком пространстве может быть утомительным.
 
-Optimal thickness is 1mm, the thickness is definitely not critical.
+Оптимальная толщина — 1мм, но толщина не критична.
 
-Designed by Sample Name & Lemontron.
+Разработана Sample Name & Lemontron.
 
-On the previous version (v1.2) the silkscreen had a mistake. The HEF and PCF labels are swapped. The EXT pads should
-read (top to bottom) PCF, TH+, HEF. This is fixed in v1.3!
+В предыдущей версии (v1.2) на шёлкографии была ошибка. Метки HEF и PCF были перепутаны. Контакты EXT должны
+читаться (сверху вниз) как PCF, TH+, HEF. Это исправлено в v1.3!

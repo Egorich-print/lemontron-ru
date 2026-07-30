@@ -2,69 +2,63 @@
 layout: default
 kofi: true
 ---
-
 <div class="home-hero">
     <div class="hero">
         <div class="hero-text">
-            <h1>Pucker up for Lemontron</h1>
+            <h1>Встречайте Lemontron</h1>
             <div class="btn-wrapper">
-                {% include button.html title="Build yours" link="/lemontron/" %}
+                {% include button.html title="Собери свой" link="/lemontron/" %}
                 {% include kofi.html %}
             </div>
         </div>
         <img src="/assets/about/body.jpg" class="hero-image" alt="Lemontron">
     </div>
 </div>
-
 <div class="home-section">
     <div class="banner-container">
         <div class="wrapper banner">
             <div class="banner-column">
                 <div class="banner-title">
                     <img class="banner-icon" src="/assets/home/3d.svg" alt="3D"/>
-                    <h2>3D Printed</h2>
+                    <h2>3D Печать</h2>
                 </div>
-                <p>Lemontron is a 3D printed RepRap-style printer inspired by the Positron</p>
+                <p>Lemontron — это 3D-печатный RepRap-принтер, вдохновлённый Positron</p>
             </div>
             <div class="banner-column">
                 <div class="banner-title">
                     <img class="banner-icon" src="/assets/home/open-source.svg" alt="OSS"/>
-                    <h2>Open Source</h2>
+                    <h2>Открытый код</h2>
                 </div>
-                <p>The original Fusion360 project is free to download & modify</p>
+                <p>Исходный проект Fusion360 можно скачать и модифицировать бесплатно</p>
             </div>
             <div class="banner-column">
                 <div class="banner-title">
                     <img class="banner-icon" src="/assets/home/diy.svg" alt="DIY"/>
-                    <h2>Do it Yourself</h2>
+                    <h2>Сделай сам</h2>
                 </div>
                 <p>
-                    But not by yourself &mdash;
-                    Get help from the <a href="{{site.discord_link}}" target="_blank">community</a>!
+                    Но не в одиночку &mdash;
+                    Получи помощь от <a href="{{site.discord_link}}" target="_blank">сообщества</a>!
                 </p>
             </div>
         </div>
     </div>
 </div>
-
 <div class="wave"></div>
-
 <div class="home-section">
-    <h2 class="home-section-title">Portable & Powerful</h2>
+    <h2 class="home-section-title">Портативный и мощный</h2>
     <div class="home-blurb">
         <div class="wrapper">
-            Lemontron claims the highest ratio of print area to volume of any printer.<br/>
-            It's so compact, it fits in a filament box.
+            Lemontron имеет самое высокое соотношение области печати к объёму среди всех принтеров.<br/>
+            Он настолько компактен, что помещается в коробку от филамента.
         </div>
     </div>
 </div>
-
 <div class="wave"></div>
-
 <div class="home-section">
-    <h2 class="home-section-title">Positrons Comparison</h2>
+    <h2 class="home-section-title">Сравнение с Positron</h2>
     <div>
-        Lemontron is the newest Positron-style printer. Here's how it stacks up:
+        Lemontron — новейший принтер в стиле Positron. Вот его преимущества:
     </div>
     <br/>
     <div class="scroller">
@@ -91,56 +85,60 @@ kofi: true
                 </th>
             </tr>
             <tr>
-                <th>Volume</th>
+                <th>Объём</th>
                 <td>180x180x165mm</td>
                 <td>180x180x165mm</td>
                 <td>180x180x173mm</td>
             </tr>
             <tr>
-                <th>Price</th>
+                <th>Цена</th>
                 <td>$413</td>
                 <td>$699</td>
                 <td>$699</td>
             </tr>
             <tr>
-                <th>Extruder</th>
-                <td>Internal Bowden</td>
-                <td>External Bowden</td>
-                <td>External Bowden</td>
+                <th>Экструдер</th>
+                <td>Внутренний Bowden</td>
+                <td>Внешний Bowden</td>
+                <td>Внешний Bowden</td>
             </tr>
             <tr>
-                <th>Chassis</th>
-                <td>Unibody</td>
-                <td>Multi-Part</td>
-                <td>Multi-Part</td>
+                <th>Шасси</th>
+                <td>Монолитное</td>
+                <td>Составное</td>
+                <td>Составное</td>
             </tr>
             <tr>
-                <th>Bed Levelling</th>
-                <td>Probe</td>
-                <td>None</td>
-                <td>Probe</td>
+                <th>Выравнивание стола</th>
+                <td>Щуп</td>
+                <td>Нет</td>
+                <td>Щуп</td>
             </tr>
             <tr>
-                <th>Power Supply</th>
-                <td>Internal</td>
-                <td>External</td>
-                <td>Internal</td>
+                <th>Блок питания</th>
+                <td>Внутренний</td>
+                <td>Внешний</td>
+                <td>Внутренний</td>
             </tr>
             <!--            <tr>-->
             <!--                <th>CNC Parts</th>-->
-            <!--                <td>0</td>-->
-            <!--                <td>20</td>-->
-            <!--                <td>3</td>-->
+            <!--                <td>Optional</td>-->
+            <!--                <td>Required</td>-->
+            <!--                <td>Required</td>-->
+            <!--            </tr>-->
+            <!--            <tr>-->
+            <!--                <th>Bed Shape</th>-->
+            <!--                <td>Rectangular</td>-->
+            <!--                <td>Rectangular</td>-->
+            <!--                <td>Rectangular</td>-->
+            <!--            </tr>-->
+            <!--            <tr>-->
+            <!--                <th>Hotend Fan</th>-->
+            <!--                <td>Single 3010</td>-->
+            <!--                <td>Dual 2510</td>-->
+            <!--                <td>Dual 2510</td>-->
             <!--            </tr>-->
         </table>
     </div>
 </div>
-
-<div class="wave"></div>
-
-<div class="home-section">
-    <div class="wrapper">
-        <h2 class="post-list-heading">Newz</h2>
-        {% include feed.html %}
-    </div>
-</div>
+{% include feed.html %}

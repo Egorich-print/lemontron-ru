@@ -4,7 +4,7 @@ title: JST VHR-3N
 qty: 1
 orders: 1
 total: 1.00
-description: PSU Connector Housing (AC Input)
+description: Корпус разъёма БП (вход AC)
 new: true
 links:
   - vendor: Digikey
@@ -15,4 +15,4 @@ kofi: true
 optional: true
 category: Electronics
 ---
-1 is used on the AC Input connector that plugs into the PSU.
+1 штука используется в разъёме входа AC, который подключается к БП.

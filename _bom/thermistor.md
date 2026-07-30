@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Thermistor
+title: Термистор
 description: NTC 3950
 qty: 1
 orders: 1
@@ -15,5 +15,5 @@ optional: false
 category: Electronics
 ---
 
-We do not actually need the thermistor at all but it's a cheap way to get some good wire for the two fans in the tool
-head.
+На самом деле термистор нам не нужен, но это дешёвый способ получить хороший провод для двух вентиляторов в головке
+инструмента.

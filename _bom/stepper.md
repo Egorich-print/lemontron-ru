@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: Stepper Motors
+title: Шаговые моторы
 qty: 4
 orders: 1
 total: 30.91
@@ -9,38 +9,32 @@ new: false
 links:
   - vendor: AliExpress
     url: https://www.aliexpress.us/item/3256805340023072.html
-    note: 17HS08-1004S - Hanpose brand. Cheapest option, found in the JourneyMaker, and you get an extra!
+    note: 17HS08-1004S — бренд Hanpose. Самый дешёвый вариант, используется в JourneyMaker, и вы получаете запасной!
   - vendor: Amazon
     url: https://www.amazon.com/dp/B091YDBK1S?&tag=lemontron-20
-    note: Different model, works for me
+    note: Другая модель, работает у меня
 modification: true
 kofi: true
 optional: false
 category: Electronics
 ---
-
-These 20mm NEMA17 motors have a faceplate 1.7" wide (43.2 mm) and length of 20mm of the motor body, excluding the shaft.
-
-The Lemontron requires 4 of these motors, as opposed to 3 on
-the [JourneyMaker](https://github.com/mcfazio2001/JourneyMaker-Positron). The Lemontron design demands precision from
-the builder, so it's required that you cut the wires and re-crimp them! Otherwise your rats nest of wires will be too
-large to fit in the Lemontron's case and the electronics will overheat.
-
-## Required Modifications
-
+Эти моторы NEMA17 20mm имеют лицевую панель шириной 1.7" (43.2 мм) и длину корпуса 20 мм, не считая вала.
+Lemontron требует 4 таких мотора, в отличие от 3 на
+[JourneyMaker](https://github.com/mcfazio2001/JourneyMaker-Positron). Конструкция Lemontron требует точности от
+сборщика, поэтому необходимо обрезать провода и переобжать их! Иначе ваше гнездо из проводов будет слишком
+большим, чтобы поместиться в корпус Lemontron, и электроника перегреется.
+## Требуемые доработки
 <ol class="steps">
     {% include step.html
-    title = "Cut motor wires"
+    title = "Обрежьте провода моторов"
     image = "motors---cut-wires.jpg"
-    content = "Cut the motor wires to the lengths 15cm, 15cm, 10cm, 23cm." %}
-
+    content = "Обрежьте провода моторов до длины 15см, 15см, 10см, 23см." %}
     {% include step.html
-    title = "Mark shaft"
+    title = "Отметьте вал"
     image = "motors---mark-shaft.jpg"
-    content = "Drop on one of the 10mm thick pulleys and mark the shaft." %}
-
+    content = "Наденьте один из 10мм шкивов и отметьте вал." %}
     {% include step.html
-    title = "Trim shaft"
+    title = "Укоротите вал"
     image = "motors---cut-shaft.jpg"
-    content = "Cut the shaft with a dremel and cutoff wheel or hack saw." %}
+    content = "Обрежьте вал дремелем с отрезным кругом или ножовкой." %}
 </ol>

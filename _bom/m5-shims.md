@@ -1,6 +1,6 @@
 ---
 layout: bom
-title: M5 Shims
+title: Шайбы M5
 qty: 2
 orders: 1
 total: 0.99
@@ -15,4 +15,4 @@ optional: false
 category: Hardware
 ---
 
-The OD can also be 9mm and still work. We only need two of these for the lead screw drive pulley.
+Наружный диаметр также может быть 9 мм — всё равно подойдёт. Нам нужно всего две таких шайбы для ведущего шкива винта Z.

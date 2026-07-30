@@ -1,10 +1,10 @@
 ---
 layout: bom
-title: M3 Brass Insert
+title: Латунная вставка M3
 qty: 9
 orders: 1
 total: 3.14
-description: 
+description:
 new: true
 links:
   - vendor: AliExpress
@@ -15,7 +15,6 @@ optional: false
 category: Hardware
 ---
 
-These brass inserts are extra long and go in straight. The Lemontron has the inserts going in from the rear for the
-maximum strength.
+Эти латунные вставки удлинённые и вкручиваются прямо. В Lemontron вставки устанавливаются с задней стороны для максимальной прочности.
 
-2 hold on the top plates, 2 hold on the idler pulley, 2 hold on the z axis, 1 holds the XY belt tensioner.
+2 крепят верхние пластины, 2 крепят обводной шкив, 2 крепят ось Z, 1 крепит натяжитель ремня XY.

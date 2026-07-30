@@ -1,20 +1,20 @@
 ---
 layout: guide
-title: Build guide
+title: Инструкция по сборке
 kofi: true
 thumbnail: /assets/guide/chassis---tool---screws.jpg
 permalink: /lemontron/build-guide/
 ---
 
-**Welcome to the build guide!** Before you assemble, make sure you grab everything you
-need-- [tools](../tools-needed/), [printed parts](../download/) and [ordered parts](../bom/). All hardware is M3 unless
-otherwise stated.
+**Добро пожаловать в руководство по сборке!** Перед сборкой убедитесь, что у вас есть всё
+необходимое— <a href='../tools-needed/'>инструменты</a>, <a href='../download/'>напечатанные детали</a> и <a href='../bom/'>комплектующие</a>. Вся фурнитура — M3, если
+не указано иное.
 
 <ol class="steps">
 {% include step.html
-title = "Print the parts"
+title = "Напечатайте детали"
 image = "intro---slicer.png"
-content = "Check out the <a href='/lemontron/download/'>Printed Parts</a> page for important information."
+content = "Ознакомьтесь со страницей <a href='/lemontron/download/'>напечатанных деталей</a> для получения важной информации."
 buttonTitle = "Download Lemontron"
 buttonIcon = "cloud_download"
 buttonLink = site.download_link
@@ -22,166 +22,163 @@ buttonTarget = "_blank"
 %}
 
 {% include step.html
-title = "Install the software"
+title = "Установите программное обеспечение"
 image = "intro---sd-card.jpg"
-content = "Use the <a href='../software-guide/'>Software Guide</a> to install the required software on to the Raspberry
-Pi and SKR Pico. The SKR Pico is hard to reach once the Lemontron is assembled!" %}
+content = "Воспользуйтесь <a href='../software-guide/'>руководством по настройке ПО</a> для установки необходимого программного обеспечения на Raspberry
+Pi и SKR Pico. После сборки Lemontron добраться до SKR Pico будет сложно!" %}
 
 {% include step.html
-title = "Insert the screws"
+title = "Вставьте винты"
 image = "bed-holder---insert-screws.jpg"
-content = "Drop two screws into the holes."
+content = "Опустите два винта в отверстия."
 screw = "M3x40/BTN" %}
 
 {% include step.html
-title = "Scrape the mating surface flat"
+title = "Зачистите поверхность сопряжения"
 image = "bed-holder---scrape.jpg"
-content = "Using a blade, lightly scrape the surface. This will remove any gaps and make the parts fit together
-beautifully." %}
+content = "С помощью лезвия слегка зачистите поверхность. Это устранит зазоры и обеспечит идеальную подгонку деталей." %}
 
 {% include step.html
-title = "Screw in the spine"
+title = "Прикрутите шпильку"
 image = "bed-holder---attach-spine.jpg"
-content = "Secure it with 5 screws."
+content = "Закрепите 5 винтами."
 screw = "M3x14/CSK"
 %}
 
 {% include step.html
-title = "Install the posts"
+title = "Установите стойки"
 image = "bed-holder---posts.jpg"
-content = "Onto the screws, drop a 12mm washer, small bearing, another washer, a yellow spring that's been cut
-in half, and a nut."
+content = "Наденьте на винты 12-мм шайбу, маленький подшипник, ещё одну шайбу, разрезанную пополам жёлтую пружину и гайку."
 screw = "M3x20/BTN"
 %}
 
-{% include tip.html tip="Follow the old machinists tapping tip, which is to drive the screw in, back it out, and
-drive it in some more, over and over. This is the best way to ensure you can reuse the plastic threads." %}
+{% include tip.html tip="Следуйте старому совету токарей: вкручивайте винт, выкручивайте его обратно и
+снова вкручивайте, снова и снова. Это лучший способ гарантировать возможность повторного использования пластиковой резьбы." %}
 
 {% include step.html
-title = "Gather Z-Axis parts"
+title = "Соберите детали оси Z"
 image = "z-axis---parts.jpg"
-content = "Gather the Z axis (printed), bracket (printed), MGW9C linear rail, 6 &times; 3d-printed spacers, 6 &times;
-8mm countersunk screws, 2 &times;
-25mm wafer head screws, M5 shims, M5 bearings, lead screw & nut, drive pulley and belt." %}
+content = "Соберите ось Z (напечатанную), кронштейн (напечатанный), линейную направляющую MGW9C, 6 &times; напечатанных проставок, 6 &times;
+8-мм винтов с потайной головкой, 2 &times;
+25-мм винта с полукруглой головкой, прокладки M5, подшипники M5, ходовой винт с гайкой, ведущий шкив и ремень." %}
 
 {% include step.html
-title = "Insert the bearings"
+title = "Вставьте подшипники"
 image = "z-axis---insert-bearings.jpg"
-content = "Insert 3 MR115 bearings into the seats."
-note = "Or, you can actually omit the top bearing if you want."
+content = "Вставьте 3 подшипника MR115 в посадочные места."
+note = "Или вы можете вообще пропустить верхний подшипник, если хотите."
 %}
 
 {% include step.html
-title = "Insert the lead screw"
+title = "Вставьте ходовой винт"
 image = "z-axis---lead-screw.jpg"
-content = "Insert the lead screw through so that it just pokes through the bottom bearing." %}
+content = "Проденьте ходовой винт так, чтобы он лишь слегка выступал из нижнего подшипника." %}
 
 {% include step.html
-title = "Drop in the first shim"
+title = "Установите первую прокладку"
 image = "z-axis---first-shim.jpg"
-content = "Drop in the first shim. This shim allows the bearing to turn while pressing against the drive pulley." %}
+content = "Установите первую прокладку. Она позволяет подшипнику вращаться, прижимаясь к ведущему шкиву." %}
 
 {% include step.html
-title = "Drop in the drive pulley"
+title = "Установите ведущий шкив"
 image = "z-axis---drive-pulley.jpg"
-content = "Drop in the drive pulley with the belt pre-installed. Advance the lead screw flush with the top of the
-pulley." %}
+content = "Установите ведущий шкив с предварительно надетыми ремнём. Продвиньте ходовой винт заподлицо с верхней частью шкива." %}
 
 {% include step.html
-title = "Fish in the second shim"
+title = "Установите вторую прокладку"
 image = "z-axis---second-shim.jpg"
-content = "Use something thin to fish in the second shim. Push the lead screw all the way through." %}
+content = "Используйте что-нибудь тонкое, чтобы установить вторую прокладку. Протолкните ходовой винт до конца." %}
 
 {% include step.html
-title = "Glue the bracket"
+title = "Приклейте кронштейн"
 image = "z-axis---bracket---glue.jpg"
-content = "Dap some supa glue on the ledge on the bracket." %}
+content = "Нанесите немного суперклея на выступ кронштейна." %}
 
 {% include step.html
-title = "Press & dry the glue"
+title = "Прижмите и высушите клей"
 image = "z-axis---bracket---press.jpg"
-content = "Press the top of the bracket onto a flat surface while it dries." %}
+content = "Прижмите верхнюю часть кронштейна к плоской поверхности, пока клей сохнет." %}
 
 {% include step.html
-title = "Clip off the support"
+title = "Отрежьте поддержку"
 image = "z-axis---bracket---remove-support.jpg"
-content = "Clip off the support from the bottom with flush cutters." %}
+content = "Отрежьте поддержку снизу заподлицо кусачками." %}
 
 {% include step.html
-title = "Insert the lead nut"
+title = "Вставьте гайку ходового винта"
 image = "z-axis---insert-lead-nut.jpg"
-content = "Insert the nut that came with the lead screw to the bracket." %}
+content = "Вставьте гайку от ходового винта в кронштейн." %}
 
 {% include step.html
-title = "Attach the lead nut"
+title = "Закрепите гайку ходового винта"
 image = "z-axis---screw-lead-nut.jpg"
-content = "Attach the lead nut to the bracket."
-note = "If your nut isn't countersunk, countersink it."
+content = "Закрепите гайку ходового винта на кронштейне."
+note = "Если ваша гайка не зенкована, зенкуйте её."
 screw = "M3x8/CSK" %}
 
 {% include step.html
-title = "Add the bracket"
+title = "Установите кронштейн"
 image = "z-axis---add-bracket.jpg"
-content = "Install the bracket onto the lead screw." %}
+content = "Установите кронштейн на ходовой винт." %}
 
 {% include step.html
-title = "Cut the lead screw"
+title = "Обрежьте ходовой винт"
 image = "z-axis---cut-lead-screw.jpg"
-content = "Align the lead screw's top with the top of the bearing seat and CUT the bottom off." %}
+content = "Совместите верх ходового винта с верхней частью посадочного места подшипника и ОТРЕЖЬТЕ нижнюю часть." %}
 
 {% include step.html
-title = "Tighten grub screws"
+title = "Затяните установочные винты"
 image = "z-axis---tighten-grub-screws.jpg"
-content = "Tighten the grub screws using a 1.5mm allen key." %}
+content = "Затяните установочные винты шестигранником на 1,5 мм." %}
 
 {% include step.html
-title = "Install the rail & spacers"
+title = "Установите рельс и проставки"
 image = "z-axis---spacers.jpg"
-content = "Lay down the rail, then starting at the top hole, add 3d printed spacers to the first 3 holes, omit the 4th
-if you want to use the spool holder, and then proceed to add the last 3 spacers. Leave the bottom two holes empty to use
-to mount the Z-axis to the chassis." %}
+content = "Уложите рельс, затем, начиная с верхнего отверстия, добавьте напечатанные проставки в первые 3 отверстия, пропустите 4-е,
+если хотите использовать держатель катушки, затем добавьте последние 3 проставки. Оставьте два нижних отверстия пустыми для
+крепления оси Z к шасси." %}
 
 {% include step.html
-title = "Screw in the rail"
+title = "Прикрутите рельс"
 image = "z-axis---install-rail.jpg"
-content = "Fasten the rail with screws in the holes that you added spacers to."
+content = "Закрепите рельс винтами в отверстиях, куда вы добавили проставки."
 screw = "M3x8/CSK" %}
 
 {% include step.html
-title = "Gather edge connector parts"
+title = "Соберите детали краевого разъёма"
 image = "z-axis---edge-connector.jpg"
-content = "Cut approximately 50cm of silicone power wire and signal wires." %}
+content = "Отрежьте примерно 50 см силиконового силового провода и сигнальных проводов." %}
 
 {% include step.html
-title = "Solder the power wires"
+title = "Припаяйте силовые провода"
 image = "z-axis---edge-connector---power-wires.jpg"
-content = "Fan out the wire strands, and use the wire to bridge the two conductors as shown. Twist the end. Solder.
-Trim the excess." %}
+content = "Распушите жилы провода и используйте его для перемычки двух проводников, как показано. Скрутите конец. Припаяйте.
+Обрежьте лишнее." %}
 
 {% include step.html
-title = "Solder the signal wires"
+title = "Припаяйте сигнальные провода"
 image = "z-axis---edge-connector---signal-wires.jpg"
-content = "Solder two thin gauge signal wires to the two middle conductors." %}
+content = "Припаяйте два тонких сигнальных провода к двум средним проводникам." %}
 
 {% include step.html
-title = "Sleeve the wires"
+title = "Наденьте оплётку на провода"
 image = "z-axis---edge-connector---sleeve.jpg"
-content = "Cut the wire sleeve to 32cm and finesse it onto the wires." %}
+content = "Отрежьте оплётку длиной 32 см и аккуратно наденьте на провода." %}
 
 {% include step.html
-title = "Cut the wires"
+title = "Обрежьте провода"
 image = "z-axis---edge-connector---cut-wires.jpg"
-content = "Cut the power wire to 44cm and the signal wires to 42cm." %}
+content = "Обрежьте силовой провод до 44 см, а сигнальные — до 42 см." %}
 
 {% include step.html
-title = "Tin the power wires"
+title = "Залудите силовые провода"
 image = "z-axis---edge-connector---strip-power-wires.jpg"
 content = "Strip 5mm of insulation from the power wires and tin them." %}
 
 {% include tip.html
-title="Note for the armchair experts who cry about ferrules"
-tip="If I hear one more idiotic comment about your stupid ferrules, I will find a tiny ferrule
-for your tiny benis and clamp it so hard that you'll wish I would use the iron instead." %}
+title="Примечание для диванных экспертов, которые плачут о наконечниках"
+tip="Если я услышу ещё один идиотский комментарий о ваших дурацких наконечниках, я найду крошечный наконечник
+для вашего крошечного... и зажму его так сильно, что вы пожалеете, что я не использовал паяльник." %}
 
 {% include step.html
 title = "Crimp signal wires"
@@ -207,7 +204,7 @@ screw = "M3x25/WFR"
 %}
 
 {% include step.html
-title = "Gather Lemonstruder parts"
+title = "Соберите детали Lemonstruder"
 image = "lemonstruder---parts.jpg"
 content = "Printed top & bottom halves, yellow spring, 8mm countersunk screw, small bearing, 2 small
 shims, and super glue." %}
@@ -246,232 +243,232 @@ image = "lemonstruder---insert-spring.jpg"
 content = "Insert the unmodified yellow boinger." %}
 
 {% include step.html
-title = "Insert the Lemonstruder"
+title = "Вставьте Lemonstruder"
 image = "lemonstruder---finished.jpg"
-content = "Insert the Lemonstruder into the left top plate." %}
+content = "Вставьте Lemonstruder в левую верхнюю пластину." %}
 
 {% include step.html
-title = "Cut motor wires"
+title = "Обрежьте провода моторов"
 image = "motors---cut-wires.jpg"
-content = "Cut the motor wires to the lengths 15cm, 15cm, 10cm, 23cm." %}
+content = "Обрежьте провода моторов до длины 15 см, 15 см, 10 см, 23 см." %}
 
 {% include step.html
-title = "Crimp motor wires"
+title = "Обожмите провода моторов"
 image = "motors---crimping.jpg"
-content = "Crimp every motor wire." %}
+content = "Обожмите каждый провод мотора." %}
 
 {% include step.html
-title = "Insert the crimps into the connector"
+title = "Вставьте контакты в разъём"
 image = "motors---connector.jpg"
-content = "Starting from the triangle mark, go in order of black, green, blue, red." %}
+content = "Начиная с отметки треугольника, вставляйте в порядке: чёрный, зелёный, синий, красный." %}
 
 {% include step.html
-title = "Gather parts for the tool"
+title = "Соберите детали для инструмента"
 image = "tool.jpg"
-content = "Tool body (printed), hotend, small fan, big fan, probe, connectors, crimps, power wires (silicone),
-signal wires, M2.5 x 6mm screws, pcb." %}
+content = "Корпус инструмента (напечатанный), хотэнд, маленький вентилятор, большой вентилятор, датчик, разъёмы, контакты, силовые провода (силиконовые),
+сигнальные провода, винты M2.5 x 6 мм, плата." %}
 
 {% include step.html
-title = "Tighten the heat break"
+title = "Затяните хитбрейк"
 image = "hotend.jpg"
-content = "The heat break is loose from the factory. You need to rebuild the hotend."
+content = "Хитбрейк ослаблен с завода. Вам нужно перебрать хотэнд."
 buttonTitle="Guide &rarr; Rebuild the Hotend"
 buttonLink="/lemontron/how-to-rebuild-positron-hotend"
 %}
 
 {% include step.html
-title = "Modify the part cooling fan"
+title = "Доработайте вентилятор обдува детали"
 image = "fan---modify.jpg"
-content = "Completely remove the two mounting tabs and wire retaining clip." %}
+content = "Полностью удалите два крепёжных выступа и зажим для проводов." %}
 
 {% include step.html
-title = "Push the wires through"
+title = "Проденьте провода"
 image = "tool---insert-wires.jpg"
-content = "Push the part cooling fan wires through the cavity of the tool head." %}
+content = "Проденьте провода вентилятора обдува детали через полость головки инструмента." %}
 
 {% include step.html
-title = "Drop in the hotend"
+title = "Установите хотэнд"
 image = "tool---insert-hotend.jpg"
-content = "The hotend will smoosh the wires and keep them in place. Now is a good time to strip the wires." %}
+content = "Хотэнд прижмёт провода и зафиксирует их. Сейчас самое время зачистить провода." %}
 
 {% include step.html
-title = "Fasten the hotend"
+title = "Закрепите хотэнд"
 image = "tool---fasten-hotend.jpg"
-content = "Fasten the hotend to the tool body."
+content = "Закрепите хотэнд на корпусе инструмента."
 screw = "M2.5x6/CSK" %}
 
 {% include step.html
-title = "Fasten the probe"
+title = "Закрепите датчик"
 image = "tool---fasten-probe.jpg"
-content = "Fasten the probe to the tool body."
+content = "Закрепите датчик на корпусе инструмента."
 screw = "M2.5x6/CSK" %}
 
 {% include step.html
-title = "Insert small fan"
+title = "Вставьте маленький вентилятор"
 image = "tool---insert-small-fan.jpg"
-content = "Insert the small fan and push it under the ledge so that it's touching the head sink." %}
+content = "Вставьте маленький вентилятор и продвиньте его под выступ, чтобы он касался радиатора." %}
 
 {% include step.html
-title = "Drop in the part cooling fan"
+title = "Установите вентилятор обдува детали"
 image = "tool---seat-part-cooling-fan.jpg"
-content = "Finish dropping in the cooling fan to lock everything in place." %}
+content = "Закончите установку вентилятора обдува, чтобы зафиксировать всё на месте." %}
 
 {% include step.html
-title = "Tin the pcb"
+title = "Залудите плату"
 image = "tool---tin-pcb.jpg"
-content = "Apple some solder to hasten the wire bonding." %}
+content = "Нанесите немного припоя для ускорения пайки проводов." %}
 
 {% include step.html
-title = "Fasten the pcb"
+title = "Закрепите плату"
 image = "tool---fasten-pcb.jpg"
-content = "Fasten the pcb to the heat sink."
+content = "Закрепите плату на радиаторе."
 screw = "M2.5x6/CSK" %}
 
 {% include step.html
-title = "Solder the hotend fan"
+title = "Припаяйте вентилятор хотэнда"
 image = "tool---solder-hotend-fan.jpg"
-content = "Solder the hotend fan (small fan) to the pads on the pcb." %}
+content = "Припаяйте вентилятор хотэнда (маленький) к контактным площадкам на плате." %}
 
 {% include step.html
-title = "Solder the part cooling fan"
+title = "Припаяйте вентилятор обдува детали"
 image = "tool---solder-part-cooling-fan.jpg"
-content = "Solder the part cooling fan (big fan) to the pads on the pcb." %}
+content = "Припаяйте вентилятор обдува детали (большой) к контактным площадкам на плате." %}
 
 {% include step.html
-title = "Solder the heater"
+title = "Припаяйте нагреватель"
 image = "tool---solder-heater.jpg"
-content = "Clip and strip the wires at the end of the heat shrink tube. Solder to the pads on the pcb." %}
+content = "Обрежьте и зачистите провода на конце термоусадочной трубки. Припаяйте к контактным площадкам на плате." %}
 
 {% include step.html
-title = "Shorten the thermistor spring"
+title = "Укоротите пружину термистора"
 image = "tool---shorten-thermistor.jpg"
-content = "Clip the spring in half." %}
+content = "Разрежьте пружину пополам." %}
 
 {% include step.html
-title = "Solder the thermistor"
+title = "Припаяйте термистор"
 image = "tool---solder-thermistor.jpg"
-content = "Clip and strip the wires and solder them to the pads on the pcb." %}
+content = "Обрежьте и зачистите провода и припаяйте их к контактным площадкам на плате." %}
 
 {% include step.html
-title = "Plug in & solder the probe"
+title = "Подключите и припаяйте датчик"
 image = "tool---solder-probe-wires.jpg"
-content = "Plug in the probe and split off one of the grounds (black or brown) and solder it to the pad. You can
-reuse this wire so don't throw it away." %}
+content = "Подключите датчик, отделите один из заземляющих проводов (чёрный или коричневый) и припаяйте его к площадке. Вы можете
+использовать этот провод повторно, так что не выбрасывайте его." %}
 
 {% include step.html
-title = "Solder the heater wire"
+title = "Припаяйте провод нагревателя"
 image = "tool---solder-ext-heater.jpg"
-content = "Solder the heater wire. Don't solder it as pictured. The pcb is literally labelled, I don't know why I
-flipped it but I did. I will replace this picture later." %}
+content = "Припаяйте провод нагревателя. Не паяйте так, как на картинке. На плате есть подписи, не знаю, почему я
+перевернул её, но я это сделал. Я заменю это фото позже." %}
 
 {% include step.html
-title = "Solder the thermistor wire"
+title = "Припаяйте провод термистора"
 image = "tool---solder-ext-thermistor.jpg"
-content = "Using the leftover wire from the probe, solder the thermistor signal wire." %}
+content = "Используя оставшийся провод от датчика, припаяйте сигнальный провод термистора." %}
 
 {% include step.html
-title = "Solder the fan wires"
+title = "Припаяйте провода вентиляторов"
 image = "tool---solder-ext-fan-wires.jpg"
-content = "Cut two wires roughly to 50cm and solder them to the two fan pads on the pcb."
-note = "On the pcb, the silk screen has a mistake. The HEF and PCF labels are swapped. From top to bottom, the correct
-wiring is PCF, TH+ and HEF."
+content = "Отрежьте два провода примерно по 50 см и припаяйте их к двум контактным площадкам вентиляторов на плате."
+note = "На плате в шёлкографии допущена ошибка. Маркировки HEF и PCF перепутаны. Сверху вниз правильное
+подключение: PCF, TH+ и HEF."
 %}
 
 {% include step.html
-title = "Wrap the wires"
+title = "Оберните провода оплёткой"
 image = "tool---wire-sleeve.jpg"
-content = "Use 47cm of wire sleeve to wrap the wires." %}
+content = "Используйте 47 см оплётки для обёртывания проводов." %}
 
 {% include step.html
-title = "Insert the clamp"
+title = "Вставьте зажим"
 image = "tool---insert-clamp.jpg"
-content = "Clamp down the wires by pushing in the clamp and securing it with a screw."
+content = "Зажмите провода, вставив зажим и закрепив его винтом."
 screw = "M3x12/BTN" %}
 
 {% include step.html
-title = "Clip the tool wires"
+title = "Обрежьте провода инструмента"
 image = "tool---clip-wires.jpg"
-content = "Cut the heater wire and probe wires to 53cm, the rest to 55cm." %}
+content = "Обрежьте провод нагревателя и датчика до 53 см, остальные — до 55 см." %}
 
 {% include step.html
-title = "Tin the heater wires"
+title = "Залудите провода нагревателя"
 image = "tool---tin-heater-wires.jpg"
-content = "Trim back 5mm off the heater wires and tin the ends." %}
+content = "Подрежьте 5 мм с проводов нагревателя и залудите концы." %}
 
 {% include step.html
-title = "Crimp the thermistor wire"
+title = "Обожмите провод термистора"
 image = "tool---connector-thermistor.jpg"
-content = "Crimp the thermistor wire and insert it into the connector side without the marking." %}
+content = "Обожмите провод термистора и вставьте в сторону разъёма без маркировки." %}
 
 {% include step.html
-title = "Crimp the hotend fan wire"
+title = "Обожмите провод вентилятора хотэнда"
 image = "tool---connector-hotend-fan.jpg"
-content = "Crimp the hotend fan wire and insert it into the connector side without the marking." %}
+content = "Обожмите провод вентилятора хотэнда и вставьте в сторону разъёма без маркировки." %}
 
 {% include step.html
-title = "Crimp the part cooling fan wire"
+title = "Обожмите провод вентилятора обдува детали"
 image = "tool---connector-part-cooling-fan.jpg"
-content = "Crimp the part cooling fan wire and insert it into the connector side without the marking." %}
+content = "Обожмите провод вентилятора обдува детали и вставьте в сторону разъёма без маркировки." %}
 
 {% include step.html
-title = "Crimp the probe sensor wires"
+title = "Обожмите провода датчика (сенсор)"
 image = "tool---connector-probe-sensor.jpg"
-content = "Crimp the probe sensor wires and insert them into position 2 & 3 as shown." %}
+content = "Обожмите сенсорные провода датчика и вставьте их в позиции 2 и 3, как показано." %}
 
 {% include step.html
-title = "Crimp the probe servo wires"
+title = "Обожмите провода датчика (серво)"
 image = "tool---connector-probe-servo.jpg"
-content = "Crimp the probe servo wires and insert them as shown; black on the marking, white on the other position."
+content = "Обожмите сервопровода датчика и вставьте их, как показано: чёрный — на маркировку, белый — в другую позицию."
 %}
 
 {% include step.html
-title = "Gather the chassis parts"
+title = "Соберите детали шасси"
 image = "chassis.jpg"
-content = "This is the rest of the parts! Draw the rest of the horse!" %}
+content = "Это оставшиеся детали! Нарисуйте остальную лошадь!" %}
 
 {% include step.html
-title = "Insert the heat set inserts"
+title = "Вставьте резьбовые вставки"
 image = "chassis---threaded-inserts.jpg"
-content = "Press in the 4 top inserts and 2 bottom inserts. These 10mm long threaded inserts are super strong. After
-pushing in the inserts, press down on the surface with a flat piece of metal to cool and ensure flatness." %}
+content = "Вдавите 4 верхних и 2 нижних вставки. Эти 10-мм резьбовые вставки очень прочные. После
+вдавливания вставок прижмите поверхность плоским куском металла для охлаждения и обеспечения плоскостности." %}
 
 {% include step.html
-title = "Insert the top z-block insert"
+title = "Вставьте верхнюю вставку Z-блока"
 image = "chassis---z-block-top-insert.jpg"
-content = "Insert the top z-block insert from the front." %}
+content = "Вставьте верхнюю вставку Z-блока спереди." %}
 
 {% include step.html
-title = "Insert the bottom z-block inserts"
+title = "Вставьте нижние вставки Z-блока"
 image = "chassis---z-block-bottom-inserts.jpg"
-content = "Insert the bottom two z-block inserts from the rear." %}
+content = "Вставьте две нижние вставки Z-блока сзади." %}
 
 {% include step.html
-title = "Insert the vertical chassis stiffeners"
+title = "Вставьте вертикальные усилители шасси"
 image = "chassis---stiffener-vertical.jpg"
 optional = true
-content = "Optionally add the two M4 45mm stiffeners." %}
+content = "Опционально добавьте два усилителя M4 45 мм." %}
 
 {% include step.html
-title = "Insert the horizontal chassis stiffeners"
+title = "Вставьте горизонтальные усилители шасси"
 image = "chassis---stiffener-horizontal.jpg"
 optional = true
-content = "Optionally add the two M5 80mm stiffeners." %}
+content = "Опционально добавьте два усилителя M5 80 мм." %}
 
 {% include step.html
-title = "Insert the AC input jack"
+title = "Вставьте входной разъём питания"
 image = "chassis---ac-input.jpg"
-content = "Slide in the AC jack and fasten with two screws."
+content = "Вставьте разъём переменного тока и закрепите двумя винтами."
 screw = "M3x14/WFR" %}
 
 {% include shock-warning.html %}
 
 {% include step.html
-title = "Modify PSU"
+title = "Доработайте блок питания"
 image = "psu---cut.jpg"
-content = "Bevel the two corners of the PSU that face outwards. The cut should bisect the screw post holes." %}
+content = "Скосите два внешних угла блока питания. Разрез должен проходить через центры отверстий для стоек." %}
 
 {% include step.html
-title = "Link the fans together"
+title = "Соедините вентиляторы вместе"
 image = "chassis---fans.jpg"
 content = "Wire two chassis fans in parallel so that the wire is long enough to reach the ports on the left of the
 MCU." %}
@@ -500,90 +497,89 @@ content = "Connect the power wires to the PSU and cut to length, tin the ends, a
 should be 18AWG or thicker. 14AWG is the largest wire the terminal blocks can accept." %}
 
 {% include step.html
-title = "Plug in the probe connectors"
+title = "Подключите разъёмы датчика"
 image = "chassis---plug-in-probe.jpg"
-content = "Connect the two probe connectors as shown- B/W on top, Y/R on bottom." %}
+content = "Подключите два разъёма датчика, как показано: ч/б сверху, ж/к снизу." %}
 
 {% include step.html
-title = "Plug in the hotend heater wires"
+title = "Подключите провода нагревателя хотэнда"
 image = "chassis---plug-in-hotend-power.jpg"
-content = "Insert the two heater wires into the top terminal block." %}
+content = "Вставьте два провода нагревателя в верхнюю клеммную колодку." %}
 
 {% include step.html
-title = "Plug in the hotend thermistor connector"
+title = "Подключите разъём термистора хотэнда"
 image = "chassis---plug-in-thermistor.jpg"
-content = "Insert the thermistor wire into the bottom left port." %}
+content = "Вставьте провод термистора в нижний левый порт." %}
 
 {% include step.html
-title = "Plug in the hotend fan connector"
+title = "Подключите разъём вентилятора хотэнда"
 image = "chassis---plug-in-hotend-fan.jpg"
-content = "Insert the hotend fan connector into the second port." %}
+content = "Вставьте разъём вентилятора хотэнда во второй порт." %}
 
 {% include step.html
-title = "Plug in the part cooling fan connector"
+title = "Подключите разъём вентилятора обдува детали"
 image = "chassis---plug-in-part-cooling-fan.jpg"
-content = "Insert the part cooling fan connector into the third port." %}
+content = "Вставьте разъём вентилятора обдува детали в третий порт." %}
 
 {% include step.html
-title = "Plug in the bed thermistor"
+title = "Подключите термистор стола"
 image = "chassis---plug-in-bed-thermistor.jpg"
-content = "Bring over the z-axis and insert the heat bed thermistor connector next to the hotend thermistor." %}
+content = "Поднесите ось Z и вставьте разъём термистора стола рядом с термистором хотэнда." %}
 
 {% include step.html
-title = "Plug in the bed heater"
+title = "Подключите нагреватель стола"
 image = "chassis---plug-in-bed-heater.jpg"
-content = "Insert the heat bed power wires into the middle terminal block and tighten." %}
+content = "Вставьте силовые провода стола в среднюю клеммную колодку и затяните." %}
 
 {% include step.html
-title = "Insert the motors"
+title = "Вставьте моторы"
 image = "chassis---insert-motors.jpg"
-content = "Bottom left motor has 15cm wire, bottom right has 23cm wire, top right has 15cm wire, top left has 10cm
-wire." %}
+content = "Нижний левый мотор — провод 15 см, нижний правый — 23 см, верхний правый — 15 см, верхний левый — 10 см." %}
 
 {% include step.html
-title = "Plug in the motors"
+title = "Подключите моторы"
 image = "chassis---plug-motor-connectors.jpg"
-content = "Referring to the SKR Pico pinout, port E connects to the top left (extruder) motor, port X to the bottom left (A) motor, port Y
-to the bottom right motor (B), port Z1 to the top right (Z-Axis) motor."
+content = "Согласно распиновке SKR Pico, порт E подключается к верхнему левому мотору (экструдер), порт X — к нижнему левому (A), порт Y
+— к нижнему правому (B), порт Z1 — к верхнему правому (ось Z)."
 buttonTitle = "SKR Pico Pinout"
 buttonLink = "/lemontron/bom/skr/"
 buttonIcon = "cable" %}
 
 {% include step.html
-title = "Solder the serial connector"
+title = "Припаяйте последовательный разъём"
 image = "raspberry-pi---solder-serial-connector.jpg"
-content = "Solder the Raspberry Pi connector as shown. You can also try using right angle pins!" %}
+content = "Припаяйте разъём Raspberry Pi, как показано. Также можно попробовать использовать угловые штырьки!" %}
 
 {% include step.html
-title = "Plug in the Raspberry Pi"
+title = "Подключите Raspberry Pi"
 image = "chassis---connect-raspberry-pi.jpg"
-content = "Connect the Raspberry Pi to the serial port." %}
+content = "Подключите Raspberry Pi к последовательному порту." %}
 
 {% include step.html
-title = "Smush the MCU"
+title = "Уложите MCU"
 image = "chassis---smush-mcu.jpg"
-content = "Smoosh the wires up and press the MCU into place." %}
+content = "Прижмите провода вверх и установите MCU на место." %}
 
 {% include step.html
-title = "Insert the risers"
+title = "Вставьте проставки"
 image = "chassis---risers.jpg"
-content = "Install the risers, the left one covers all the wires, and the right one covers all except the extruder
-motor's wires." %}
+content = "Установите проставки: левая закрывает все провода, правая — все, кроме проводов
+мотора экструдера." %}
 
 {% include step.html
-title = "Screw in the risers"
+title = "Прикрутите проставки"
 image = "chassis---risers---screws.jpg"
-content = "Flip it over and fix the riser in place with two 8mm countersinks."
+content = "Переверните и закрепите проставку двумя 8-мм винтами с потайной головкой."
 screw = "M3x8/CSK" %}
 
 {% include step.html
-title = "Attach Raspberry Pi"
+title = "Закрепите Raspberry Pi"
 image = "chassis---screw-raspberry-pi.jpg"
-content = "Use four screws to attach the Raspberry Pi."
+content = "Используйте четыре винта для крепления Raspberry Pi."
 screw = "M2.5x6/CSK" %}
 
 {% include step.html
-title = "Insert nut"
+title = "Вставьте гайку"
 image = "rail---insert-nut.jpg"
 content = "Insert a nut onto the Y-Rail (MGN12C) by pulling it in from behind with a screw." %}
 
@@ -593,92 +589,92 @@ image = "rail---install-tensioner.jpg"
 content = "On the same rail, install the tensioner over the nut." %}
 
 {% include step.html
-title = "Prepare two posts"
+title = "Подготовьте две стойки"
 image = "rail---tensioner---posts.jpg"
-content = "Onto the screw, drop a big bearing, a shim, and a washer."
+content = "Наденьте на винт большой подшипник, прокладку и шайбу."
 screw = "M3x12/BTN" %}
 
 {% include step.html
-title = "Install the posts"
+title = "Установите стойки"
 image = "rail---tensioner---install-bearings.jpg"
-content = "Install the bearing posts into the tensioner." %}
+content = "Установите подшипниковые стойки в натяжитель." %}
 
 {% include step.html
-title = "Install the rail"
+title = "Установите рельс"
 image = "chassis---install-rail.jpg"
-content = "Slide in the rail. You might want to tap it down with a mallet. Verify the wires that run under the rail
-are tidy." %}
+content = "Вставьте рельс. Возможно, стоит подбить его киянкой. Проверьте, что провода под рельсом
+аккуратно уложены." %}
 
 {% include step.html
-title = "Fasten the rail"
+title = "Закрепите рельс"
 image = "chassis---fasten-rail.jpg"
-content = "Screw the rail to the chassis. You must go slow, alternate short rotations and
-don't overheat the plastic."
+content = "Прикрутите рельс к шасси. Нужно действовать медленно, чередовать короткие обороты и
+не перегревать пластик."
 screw = "M3x14/CSK" %}
 
 {% include step.html
-title = "Insert the bonus screw"
+title = "Вставьте дополнительный винт"
 image = "chassis---bonus-screw.jpg"
-content = "From the bottom, fasten the rail tightly to the chassis."
+content = "Снизу плотно прикрутите рельс к шасси."
 screw = "M3x20/CSK" %}
 
 {% include step.html
-title = "Tape the motors"
+title = "Заклейте моторы скотчем"
 image = "chassis---tape.jpg"
-content = "Tape the motors. Without tape, the wires will fly away. You need to tape it before installing
-the mid plates." %}
+content = "Заклейте моторы скотчем. Без скотча провода разлетятся. Заклеивать нужно до установки
+средних пластин." %}
 
 {% include step.html
-title = "Install the right midplate"
+title = "Установите правую среднюю пластину"
 image = "chassis---install-right-midplate.jpg"
-content = "Drop the right midplate on top of the motors, making sure you can press it flat. Verify from every angle
-that there is no gap." %}
+content = "Установите правую среднюю пластину поверх моторов, убедившись, что она ложится плоско. Проверьте со всех сторон,
+что нет зазора." %}
 
 {% include step.html
-title = "Secure the right motors"
+title = "Закрепите правые моторы"
 image = "midplate---right---motor-mounts.jpg"
-content = "Secure the motors to the right midplate, filling the four countersunk motor mount holes."
+content = "Закрепите моторы на правой средней пластине, заполнив четыре потайных отверстия крепления моторов."
 screw = "M3x8/CSK" %}
 
 {% include step.html
-title = "Install the extra screw"
+title = "Установите дополнительный винт"
 image = "midplate---right---locator-screw.jpg"
-content = "Add another screw to further secure the midplate to the chassis."
+content = "Добавьте ещё один винт для дополнительной фиксации средней пластины к шасси."
 screw = "M3x20/CSK" %}
 
 {% include step.html
-title = "Install the lower pulley"
+title = "Установите нижний шкив"
 image = "midplate---right---lower-pulley.jpg"
-content = "Onto the screws, drop a big bearing, a medium shim, and a big washer. Screw it all the way through the
-chassis."
+content = "Наденьте на винты большой подшипник, среднюю прокладку и большую шайбу. Вкрутите через
+шасси насквозь."
 screw = "M3x25/WFR" %}
 
 {% include step.html
-title = "Install the upper pulley"
+title = "Установите верхний шкив"
 image = "midplate---right---upper-pulley.jpg"
-content = "Onto the screws, drop a small flanged bearing, a small shim, another small flanged bearing, and
-another small shim. This post threads into the motor. The flanges serve as guides for the belt."
+content = "Наденьте на винты маленький фланцевый подшипник, маленькую прокладку, ещё один маленький фланцевый подшипник и
+ещё одну маленькую прокладку. Эта стойка вкручивается в мотор. Фланцы служат направляющими для ремня."
 screw = "M3x14/WFR" %}
 
 {% include step.html
-title = "Install extruder gear"
+title = "Установите шестерню экструдера"
 image = "chassis---install-extruder-gear.jpg"
-content = "On the top left motor, and using several fingers, line up the top of the extruder gear with a pulley and
-fasten the grub screw to the flat side of the shaft." %}
+content = "На верхнем левом моторе, используя несколько пальцев, выровняйте верх шестерни экструдера со шкивом и
+затяните установочный винт на плоской стороне вала." %}
 
 {% include step.html
-title = "Install left midplate"
+title = "Установите левую среднюю пластину"
 image = "chassis---install-left-midplate.jpg"
-content = "Insert the wire harnesses into the slots in the midplate and lay the midplate into position. Verify there
-is no gap." %}
+content = "Вставьте жгуты проводов в пазы средней пластины и уложите пластину на место. Убедитесь,
+что зазора нет." %}
 
 {% include step.html
-title = "Tug the cables"
+title = "Натяните кабели"
 image = "chassis---tug-cables.jpg"
-content = "Remove the slack in the cables." %}
+content = "Устраните провисание кабелей." %}
 
 {% include step.html
-title = "Insert the motor mount screws"
+title = "Вставьте винты крепления моторов"
 image = "midplate---left---motor-mounts.jpg"
 content = "Secure the motors to the left midplate, filling the four countersunk motor mount holes with 8mm
 countersinks."
@@ -695,9 +691,9 @@ image = "midplate---left---upper-pulley.jpg"
 content = "Same as the right one." %}
 
 {% include step.html
-title = "Install the extra screw"
+title = "Установите дополнительный винт"
 image = "midplate---left---locator-screw.jpg"
-content = "Add another screw to further secure the midplate to the chassis."
+content = "Добавьте ещё один винт для дополнительной фиксации средней пластины к шасси."
 screw = "M3x20/CSK" %}
 
 {% include step.html
@@ -753,227 +749,227 @@ content = "Drop the spacer (printed) onto the Y axis carriage." %}
 {% include step.html
 title = "Attach the X rail"
 image = "rail---attach-x-rail.jpg"
-content = "Drop the X rail on top of the spacer and screw it in with two screws." screw = "M3x20/CSK" %}
+content = "Установите рельс X поверх проставки и прикрутите двумя винтами." screw = "M3x20/CSK" %}
 
 {% include step.html
-title = "Create bearing towers"
+title = "Создайте подшипниковые башни"
 image = "rail---bearing-towers.jpg"
-content = "On the screws, drop a big bearing, a medium shim, a large washer, a small shim, a
-small flanged bearing, small shim, small normal bearing, and small shim."
+content = "Наденьте на винт большой подшипник, среднюю прокладку, большую шайбу, маленькую прокладку,
+маленький фланцевый подшипник, маленькую прокладку, маленький обычный подшипник и маленькую прокладку."
 screw = "M3x16/BTN"
-note = "The belt rides on the normal bearing and the flanged bearing prevents it from riding up." %}
+note = "Ремень ходит по обычному подшипнику, а фланцевый предотвращает его сползание вверх." %}
 
 {% include step.html
-title = "Install bearing towers"
+title = "Установите подшипниковые башни"
 image = "rail---install-bearing-towers.jpg"
-content = "Screw the two bearing towers into the top positions in the Y carriage." %}
+content = "Вкрутите две подшипниковые башни в верхние позиции каретки Y." %}
 
 {% include step.html
-title = "Cut a piece of belt"
+title = "Отрежьте кусок ремня"
 image = "clip---cut-belt.jpg"
-content = "Cut a piece of belt that precisely fits into the recess in the belt clip." %}
+content = "Отрежьте кусок ремня, который точно помещается в углубление зажима ремня." %}
 
 {% include step.html
-title = "Dap some super glue"
+title = "Нанесите суперклей"
 image = "clip---super-glue.jpg"
 optional = true
-content = "Dap some super glue on the belt. The glue is not required, but it really makes it easier to put the belt
-into the clip." %}
+content = "Нанесите немного суперклея на ремень. Клей не обязателен, но с ним гораздо проще вставить ремень
+в зажим." %}
 
 {% include step.html
-title = "Link the belts"
+title = "Соедините ремни"
 image = "clip---glue-belts.jpg"
-content = "Hold the long piece of belt to the short one, overlapping half of it as shown." %}
+content = "Соедините длинный кусок ремня с коротким, перекрыв половину, как показано." %}
 
 {% include step.html
-title = "Insert one side"
+title = "Вставьте одну сторону"
 image = "clip---insert-belt.jpg"
-content = "Insert the belt into the clip and verify that the short belt is seated properly." %}
+content = "Вставьте ремень в зажим и убедитесь, что короткий ремень сидит правильно." %}
 
 {% include step.html
-title = "Insert the other side"
+title = "Вставьте другую сторону"
 image = "clip---insert-other-side-belt.jpg"
-content = "Insert the other side of the belt temporarily. You can trim it later." %}
+content = "Временно вставьте другую сторону ремня. Вы сможете обрезать его позже." %}
 
 {% include step.html
-title = "Lubricate belts"
+title = "Смажьте ремни"
 image = "belt-route---lubrication.jpg"
-content = "Lubricate the sides of the belt (not the teeth) with silicone based lube. Don't AT me for using sex lube,
-it's a joke." %}
+content = "Смажьте боковые стороны ремня (не зубцы) силиконовой смазкой. Не пишите мне из-за секс-смазки,
+это шутка." %}
 
 {% include step.html
-title = "Route the belts"
+title = "Проложите ремни"
 image = "belt-route---tower---lower-bearings.jpg"
-content = "Hook the belt over the towers, placing it on the lowest bearing." %}
+content = "Зацепите ремень за башни, разместив его на самом нижнем подшипнике." %}
 
 {% include step.html
-title = "Around the lower bearings"
+title = "Вокруг нижних подшипников"
 image = "belt-route---lower-bearings.jpg"
-content = "Hook the lower bearings." %}
+content = "Зацепите нижние подшипники." %}
 
 {% include step.html
-title = "Around the upper bearings"
+title = "Вокруг верхних подшипников"
 image = "belt-route---upper-bearings.jpg"
-content = "Wrapping around the drive pulleys, hook the upper bearings." %}
+content = "Обогнув ведущие шкивы, зацепите верхние подшипники." %}
 
 {% include step.html
-title = "Around the tensioner"
+title = "Вокруг натяжителя"
 image = "belt-route---tensioner.jpg"
-content = "Wrap the belts around the tensioner bearings, the two strands coming down the middle." %}
+content = "Оберните ремни вокруг подшипников натяжителя, две нити идут вниз посередине." %}
 
 {% include step.html
-title = "Around the tower again"
+title = "Снова вокруг башни"
 image = "belt-route---tower---upper-bearings.jpg"
-content = "Hook the tower bearings, this time the upper ones, heading out to the X rail bearings." %}
+content = "Зацепите подшипники башни, на этот раз верхние, направляясь к подшипникам рельса X." %}
 
 {% include step.html
-title = "Around the X rail"
+title = "Вокруг рельса X"
 image = "belt-route---x-rail.jpg"
-content = "Route the belt around the X rail. Trim the excess and reattach the belt to the clip." %}
+content = "Проложите ремень вокруг рельса X. Обрежьте лишнее и закрепите ремень обратно в зажиме." %}
 
 {% include step.html
-title = "Screw in the tensioner"
+title = "Прикрутите натяжитель"
 image = "tensioner---screw.jpg"
-content = "Push the tensioner towards the Z block, then fix the tensioner in place with a screw. This should be loose."
+content = "Толкните натяжитель к Z-блоку, затем зафиксируйте натяжитель винтом. Он должен быть свободным."
 screw = "M3x25/WFR" %}
 
 {% include tip.html
-title="But loose belt? Is Lemontron a moron?"
-tip="You should feel the elasticity, and you should not be able to strum the belt. Why? Because it's not CoreXY!
-With only one belt and the same amount of friction total."
+title = "Но ремень ослаблен? Lemontron — дурак?"
+tip="Вы должны чувствовать эластичность, но не должны иметь возможность перебирать ремень как струну гитары.
+С одним ремнём и тем же общим трением."
 icon="info" %}
 
 {% include step.html
-title = "Thoroughly test"
+title = "Тщательно протестируйте"
 image = "belt-route---test.jpg"
-content = "Thoroughly test and tune the belt tension. When you feel that the friction is negligible, it's ready." %}
+content = "Тщательно протестируйте и отрегулируйте натяжение ремней. Когда трение станет незначительным, всё готово." %}
 
 {% include step.html
-title = "Install top plates"
+title = "Установите верхние пластины"
 image = "top-plates---install.jpg"
-content = "Drop in the two top plates." %}
+content = "Установите две верхние пластины." %}
 
 {% include step.html
-title = "Fasten the outer screws"
+title = "Закрепите внешние винты"
 image = "top-plates---outer-screws.jpg"
-content = "Fasten the top plates to the chassis on the 6 outer holes along the edges."
+content = "Закрепите верхние пластины на шасси в 6 внешних отверстиях по краям."
 screw = "M3x20/CSK" %}
 
 {% include step.html
-title = "Fasten the inner screws"
+title = "Закрепите внутренние винты"
 image = "top-plates---inner-screws.jpg"
-content = "Fasten the top plates to the motors on the 4 inner holes. Bonus points if you
-fabricate 15mm countersinks for a better fit."
+content = "Закрепите верхние пластины на моторах в 4 внутренних отверстиях. Бонусные очки, если
+сделаете 15-мм зенковку для лучшей посадки."
 screw = "M3x14/CSK" %}
 
 {% include step.html
-title = "Attach the tool head"
+title = "Установите головку инструмента"
 image = "chassis---tool---install.jpg"
-content = "Drop on the tool head." %}
+content = "Установите головку инструмента." %}
 
 {% include step.html
-title = "Screw on the tool head"
+title = "Прикрутите головку инструмента"
 image = "chassis---tool---screws.jpg"
-content = "Screw on the tool head."
+content = "Прикрутите головку инструмента."
 screw = "M3x14/CSK" %}
 
 {% include step.html
-title = "Attach the belt clip"
+title = "Закрепите зажим ремня"
 image = "chassis---tool---attach-clip.jpg"
-content = "Flip over the printer and attach the clip with two screws."
+content = "Переверните принтер и закрепите зажим двумя винтами."
 screw = "M3x8/CSK" %}
 
 {% include step.html
-title = "Attach the Z idler arm"
+title = "Установите обводной рычаг оси Z"
 image = "chassis---attach-z-idler.jpg"
-content = "Attach the z idler arm. To make the bearing stack, on a 14mm wafer head, drop a big bearing, medium shim,
-big bearing, and medium shim." screw = "M3x14/WFR" %}
+content = "Установите обводной рычаг оси Z. Для сборки стопки подшипников: на 14-мм винт с полукруглой головкой наденьте большой подшипник, среднюю прокладку,
+большой подшипник и среднюю прокладку." screw = "M3x14/WFR" %}
 
 {% include step.html
-title = "Attach the Z axis"
+title = "Установите ось Z"
 image = "chassis---attach-z-axis.jpg"
-content = "Hook the Z axis drive belt on the pulley. Drop the Z axis into place. Tighten the idler arm." %}
+content = "Зацепите приводной ремень оси Z за шкив. Установите ось Z на место. Затяните обводной рычаг." %}
 
 {% include step.html
-title = "Screw in Z axis"
+title = "Прикрутите ось Z"
 image = "chassis---screw-in-z-axis.jpg"
-content = "Screw in the Z axis. Rev B uses two button heads instead of the countersinks shown in the picture."
+content = "Прикрутите ось Z. Версия Rev B использует два винта с полукруглой головкой вместо потайных, как показано на фото."
 screw = "M3x16/BTN" %}
 
 {% include step.html
-title = "Rough up bowden tube"
+title = "Зашершавьте трубку Боудена"
 image = "bowden---rough-up.jpg"
-content = "Rough up at least 1cm of the bowden tube." %}
+content = "Зашершавьте как минимум 1 см трубки Боудена." %}
 
 {% include step.html
-title = "Pour glue on bowden tube"
+title = "Нанесите клей на трубку Боудена"
 image = "bowden---glue.jpg"
-content = "Pour a generous amount of glue on the end of the bowden tube." %}
+content = "Нанесите щедрое количество клея на конец трубки Боудена." %}
 
 {% include step.html
-title = "Insert the bowden tube"
+title = "Вставьте трубку Боудена"
 image = "bowden---insert-outlet.jpg"
-content = "Insert the bowden tube into the top plates. There is a lot of clearance, so the glue will go all the way
-down." %}
+content = "Вставьте трубку Боудена в верхние пластины. Зазор большой, так что клей пройдёт
+до конца." %}
 
 {% include tip.html
-title="Surely there's a better way?"
-tip="Sometimes the simple solutions are the best. With the absurd contact patch of about 2cm², the glue will hold
-the tube until the end of time."
+title = "Наверняка есть способ лучше?"
+tip="Иногда простые решения — самые лучшие. С абсурдной площадью контакта около 2 см² клей будет держать
+трубку до скончания времён."
 icon="info" %}
 
 {% include step.html
-title = "Zip tie the bowden tube"
+title = "Зафиксируйте трубку Боудена стяжками"
 image = "bowden---zip.jpg"
-content = "Zip tie the bowden tube with 2 zip ties, one at 10cm, another at 20cm." %}
+content = "Зафиксируйте трубку Боудена 2 стяжками: одну на 10 см, другую на 20 см." %}
 
 {% include step.html
-title = "Mark the bowden tube"
+title = "Отметьте трубку Боудена"
 image = "bowden---mark.jpg"
-content = "Holding the tube approximately where it needs to go, mark the bowden tube as pictured." %}
+content = "Держа трубку примерно в нужном положении, отметьте трубку Боудена, как показано." %}
 
 {% include step.html
-title = "Cut the bowden tube"
+title = "Обрежьте трубку Боудена"
 image = "bowden---cut.jpg"
-content = "SNIP, SNIP! The end needs to be as straight as possible." %}
+content = "ЧИК, ЧИК! Конец должен быть максимально ровным." %}
 
 {% include step.html
-title = "Insert bowden tube"
+title = "Вставьте трубку Боудена в инструмент"
 image = "bowden---insert-inlet.jpg"
-content = "Insert the bowden tube all the way into the tool end." %}
+content = "Вставьте трубку Боудена до упора в сторону инструмента." %}
 
 {% include step.html
-title = "Insert the clip"
+title = "Вставьте зажим"
 image = "bowden---insert-clip.jpg"
 content = "While still putting pressure on the bowden tube, pull out the collar and install the orange clip." %}
 
 {% include step.html
-title = "Attach the bed holder"
+title = "Закрепите держатель стола"
 image = "final---bed-holder.jpg"
-content = "Attach the bed holder to the Z carriage with the two captive screws." %}
+content = "Закрепите держатель стола на каретке Z двумя невыпадающими винтами." %}
 
 {% include step.html
-title = "Slide in the bed"
+title = "Установите стол"
 image = "final---attach-bed.jpg"
-content = "Slide the bed into the spring-loaded posts." %}
+content = "Установите стол на подпружиненные стойки." %}
 
 {% include step.html
-title = "Add the spool holder"
+title = "Добавьте держатель катушки"
 image = "final---filament-spool.jpg"
 optional = true
-content = "Attach the spool holder through the unpopulated 4th hole on the Z axis."
+content = "Закрепите держатель катушки через незанятое 4-е отверстие на оси Z."
 screw = "M3x40/BTN"
-note = "This one is an upgraded model designed by @AngryTaco!" %}
+note = "Эта обновлённая модель разработана @AngryTaco!" %}
 
 {% include step.html
-title = "You've reached the end!"
+title = "Вы дошли до конца!"
 image = "final---beauty.jpg"
-content = "You just built the whole thing. Now wash up, you're probably covered in solder fumes." %}
+content = "Вы только что собрали всё это. Теперь умойтесь — вы, вероятно, покрыты парами припоя." %}
 
 {% include step.html
-title = "Sike you've not reached the end!"
+title = "Шутка, вы ещё не дошли до конца!"
 image = "calibration---adjust-screw.jpg"
-content = "Use the handy guide to do your one-time calibration."
+content = "Воспользуйтесь удобным руководством для одноразовой калибровки."
 buttonTitle="Guide &rarr; How to Calibrate"
 buttonLink="/lemontron/how-to-calibrate"
 %}
