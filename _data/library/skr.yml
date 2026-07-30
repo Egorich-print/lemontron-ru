@@ -1,0 +1,16 @@
+title: SKR Pico
+price: 32.00
+new: false
+links:
+  - product: BigTreeTech
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256803871809942.html
+      - vendor: Amazon
+        url: https://www.amazon.com/dp/B09MVJ5XKH?tag=lemontron-20
+manual: /assets/downloads/bigtreetech-skr-pico-manual.pdf
+md: |-
+  A compact control board manufactured by [BigTreeTech](https://bigtree-tech.com/), a well-known
+  company in the 3D printing community.
+  
+  ![SKR Pico Pinout](/assets/content/skr-pico-pinout.png)

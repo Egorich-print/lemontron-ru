@@ -1,0 +1,12 @@
+title: 683
+price: 0.77
+new: true
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256806541874652.html
+dimensions:
+  Outer Diameter: 7mm
+  Inner Diameter: 3mm
+  Width: 3mm

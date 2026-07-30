@@ -1,0 +1,17 @@
+title: M3x5x10
+price: 0.34
+description:
+new: true
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256805590685220.html
+      - vendor: Amazon
+        url: https://www.amazon.com/dp/B0CTCSKVGY?tag=lemontron-20
+md: |-
+  These brass inserts are extra long and go in straight.
+dimensions:
+  Width: 5mm
+  Length: 10mm
+  Thread: M3

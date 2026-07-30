@@ -1,0 +1,12 @@
+title: M3 x 5mm x 0.2mm
+price: 0.02
+new: true
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256802114850018.html
+dimensions:
+  Inner Diameter: 3mm
+  Outer Diameter: 5mm
+  Thickness: 0.2mm

@@ -21,7 +21,7 @@ link="/lemontron/download/" %}
 {% include button.html
 icon="looks_two"
 title="Заказать детали"
-link="/lemontron/bom/" %}
+link="/lemontron-rev-a/bom/" %}
 
 {% include button.html
 icon="looks_3"

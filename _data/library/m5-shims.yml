@@ -1,0 +1,9 @@
+title: M5 x 8mm x 0.2mm
+qty: 2
+price: 0.50
+new: true
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256801859874107.html

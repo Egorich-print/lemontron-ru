@@ -1,0 +1,13 @@
+title: Bondtech
+price: 2.07
+new: true
+links:
+  - product: Generic
+    links:
+    - vendor: AliExpress
+      url: https://www.aliexpress.com/item/2251832783805221.html
+dimensions:
+  Inner Diameter: 5mm
+  Outer Diameter: 7mm
+  Gear Pitch: 1.5mm
+  Grub Screw: M3

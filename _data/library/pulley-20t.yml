@@ -1,0 +1,18 @@
+title: 20T/5mm Bore
+price: 1.04
+new: false
+dimensions:
+  Height: 10mm
+  Inner Diameter / Bore: 5mm
+  Outer Diameter: 16mm
+  Teeth: 20
+  Belt Profile: 2GT
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/2251832727442477.html
+md: |-
+  A compact design that locates the grub screw inside the teeth area, enabling the Lemontron to exist.
+
+  KB3D sales a Positron-specific pulley that separates the grub screw and teeth areas. These do not work with the Lemontron.

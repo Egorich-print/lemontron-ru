@@ -2,8 +2,7 @@
 layout: post
 title:  "Как выполнить калибровку"
 categories: guide
-thumbnail: /assets/guide/calibration---adjust-screw.jpg
-permalink: /lemontron/how-to-calibrate/
+thumbnail: /lemontron-rev-a/build-guide/calibration---adjust-screw.jpg
 ---
 
 После сборки Lemontron необходимо выполнить разовую калибровку! Это очень важный шаг, чтобы ваша

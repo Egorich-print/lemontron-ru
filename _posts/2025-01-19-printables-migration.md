@@ -2,7 +2,7 @@
 layout: post
 title:  "Lemontron присоединяется к миграции на Printables"
 header_title: Printables update
-categories: update
+categories: news
 thumbnail: /assets/content/printables.png
 permalink: /news/:title
 ---
@@ -22,7 +22,7 @@ Bambu считает себя хитрыми, но это не так; Lemontron
 
 Отныне я буду делать официальные релизы через платформу, которая заслуживает нашего доверия — Printables от Prusa!
 
-{% include button.html
-title="Download Lemontron"
+{% include button.liquid
+title="Download Lemontron on Printables"
 link=site.download_link
 target="_blank" %}

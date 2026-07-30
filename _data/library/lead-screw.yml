@@ -1,0 +1,14 @@
+title: 5mm
+price: 8.33
+new: false
+links:
+  - product: Generic
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/3256804397445121.html
+md: Includes the nut.
+dimensions:
+  Length: 250mm
+  Diameter: 5mm
+  Pitch: 1mm
+  Lead: 4mm

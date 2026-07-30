@@ -1,0 +1,17 @@
+title: MGN9C
+price: 9.41
+new: false
+links:
+  - product: Generic Stainless Steel
+    links:
+      - vendor: AliExpress
+        url: https://www.aliexpress.com/item/2255800077919268.html
+  - product: Generic Black
+    links:
+      - vendor: Amazon
+        url: https://www.amazon.com/dp/B0BZGZ1RSS?tag=lemontron-20
+md: |-
+  Don't lose the balls!
+  
+  Rails are not pre-lubricated from the factory. Any factory oil prevents corrosion. I highly recommend wiping off the oils with alcohol, and [lubricating with
+  Teflon or lithium grease](https://www.youtube.com/watch?v=6pHqm6MIkh4) for optimal performance.

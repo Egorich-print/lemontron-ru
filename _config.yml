@@ -6,11 +6,13 @@ url: "https://lemontron.com"
 youtube_username: lemontron
 bluesky_username: lemontron.com
 discord_link: https://discord.com/invite/gSjfn4rnrm
-download_link: https://www.printables.com/@Lemontron_2851066
+download_link: https://www.printables.com/@Lemontron
+highlighter: none
+permalink: /:categories/:title/
 collections:
-  bom:
+  troubleshooting:
     output: true
-    permalink: /lemontron/bom/:path/
-plugins:
-  - jekyll-feed
-permalink: /blog/:title
+    permalink: /troubleshooting/:title/
+exclude:
+  - "configurator/*.raw"
+  - "configurator-app"
