@@ -3,6 +3,8 @@ email: james@lemontron.com
 description: "Lemontron is a portable printer that packs down into a filament box."
 baseurl: ""
 url: "https://lemontron.com"
+lang: ru
+english_url: "https://lemontron.com"
 youtube_username: lemontron
 bluesky_username: lemontron.com
 discord_link: https://discord.com/invite/gSjfn4rnrm

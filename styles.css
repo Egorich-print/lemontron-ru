@@ -173,6 +173,8 @@ tr > *:last-child {padding-right:0;}
 .site-title {font-size:26px; font-weight:300; margin-bottom:0; padding:10px 0;}
 .site-title img {height:40px; display:block;}
 .site-nav {display:flex; align-items:center; gap:20px;}
+.lang-switcher {font-family:var(--header-font), sans-serif; font-size:13px; color:#ff0; text-transform:uppercase; letter-spacing:0.5px; font-weight:700; text-decoration:none; transition:opacity .2s;}
+.lang-switcher:hover {text-decoration:none !important; opacity:.7;}
 .page-link {color:inherit; font-size:16px; display:flex; align-items:center; gap:5px;}
 .page-link.active {font-weight:800;}
 
@@ -183,6 +185,7 @@ tr > *:last-child {padding-right:0;}
 .footer-col a {display:flex; align-items:center; gap:8px;}
 .footer-col h4 {margin-bottom:0; font-size:12px;}
 .site-footer .btn-support {border-radius:18px; background:#303; padding:0 8px;}
+.footer-lang {margin-top:20px;}
 
 @media (max-width:640px) {
     .site-footer .wrapper {flex-direction:column; align-items:center;}
