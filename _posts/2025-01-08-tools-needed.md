@@ -4,7 +4,7 @@ title: Необходимые инструменты
 description: Партнёрские ссылки!
 categories: guide
 kofi: true
-thumbnail: /assets/guide/bed-holder---attach-spine.jpg
+thumbnail: /lemontron-rev-a/build-guide/bed-holder---attach-spine.jpg
 permalink: /lemontron/:title/
 ---
 
@@ -93,7 +93,7 @@ image = "https://m.media-amazon.com/images/I/51maEt4e8LL._AC_SX679_.jpg"
 {% include tool-item.html
 title = "Soldering Iron"
 amazon = "B096X6SG13"
-image = "/assets/content/pinecil.jpg"
+image = "/assets/tools/soldering-iron.png"
 %}
 </div>
 

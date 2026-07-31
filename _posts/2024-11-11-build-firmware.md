@@ -3,7 +3,7 @@ layout: post
 title: "Как собрать Klipper"
 category: guide
 kofi: true
-thumbnail: /assets/guide/intro
+thumbnail: /lemontron-rev-a/build-guide/intro---print-the-parts.jpg
 ---
 Вы всегда можете скачать предварительно скомпилированную прошивку, но сборка самостоятельно может быть хорошим способом сохранить контроль над процессом, например, чтобы включить или отключить дополнительные функции. Это руководство даст вам базовое понимание того, как собрать Klipper.
 

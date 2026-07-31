@@ -2,7 +2,7 @@
 layout: guide
 title: Инструкция по сборке
 kofi: true
-thumbnail: /assets/guide/chassis---tool---screws.jpg
+thumbnail: /lemontron-rev-a/build-guide/chassis---tool---screws.jpg
 permalink: /lemontron/build-guide/
 ---
 

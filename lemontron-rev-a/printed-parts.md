@@ -5,6 +5,7 @@ header_title: Скачать
 description: Настройки и материалы
 category: Assembly
 kofi: true
+printer: lemontron-rev-a
 thumbnail: /assets/content/printed-parts.jpg
 permalink: /lemontron/download/
 ---

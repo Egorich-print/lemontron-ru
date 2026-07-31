@@ -2,9 +2,9 @@
 layout: post
 title: Руководство по программному обеспечению
 kofi: true
-thumbnail: /assets/guide/intro---sd-card.jpg
+thumbnail: /lemontron-rev-a/build-guide/intro---sd-card.jpg
+categories: [ guide ]
 permalink: /lemontron/software-guide/
-categories: guide
 ---
 
 Официальный программный стек Lemontron — Mainsail OS на Raspberry Pi.
