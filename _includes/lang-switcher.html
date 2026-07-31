@@ -1,0 +1,7 @@
+{%- if page.lang == "ru" -%}
+{%- assign en_url = page.url | remove_first: "/ru" -%}
+<a href="{{en_url | relative_url}}" class="lang-switcher">English</a>
+{%- else -%}
+{%- assign ru_url = page.url | prepend: "/ru" -%}
+<a href="{{ru_url | relative_url}}" class="lang-switcher">Русский</a>
+{%- endif -%}
